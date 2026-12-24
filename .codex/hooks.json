@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node '/Users/aspl187/Desktop/akhil_system/Company Enhancement Projects/augastam_e2e_testing/.codex/hooks/db-readonly-guard.js'",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

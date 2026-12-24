@@ -1,0 +1,23 @@
+[shell_environment_policy]
+inherit = "core"
+
+[shell_environment_policy.set]
+CLAUDE_CODE_SUBAGENT_MODEL = "sonnet"
+
+[mcp_servers.augastam-test-studio]
+command = "node"
+args = ["portal/mcp-server.mjs"]
+env_vars = [
+    "PORTAL_URL",
+    "PORTAL_MCP_USER",
+    "PORTAL_MCP_PASSWORD",
+]
+
+[mcp_servers.playwright-test]
+command = "cmd"
+args = [
+    "/c",
+    "npx",
+    "playwright",
+    "run-test-mcp-server",
+]
