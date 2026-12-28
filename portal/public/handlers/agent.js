@@ -2,7 +2,7 @@ import { api } from '../api.js';
 import { closeDialog, dialogError } from '../components/dialogs.js';
 import { $ } from '../components/dom.js';
 import { toast } from '../components/widgets.js';
-import { agentStore, loadAgent, openAgentJob, paintAgent, runKey, showAgentFile, showAgentInsights, startAgent } from '../pages/agent.js';
+import { agentStore, hasAgentExtra, loadAgent, openAgentJob, paintAgent, paintAgentActions, runKey, showAgentFile, showAgentInsights, startAgent } from '../pages/agent.js';
 import { addFiles, refreshIntake, runUploads, startAnalysis } from '../pages/intake.js';
 import { noteReadiness, refreshReadiness } from '../pages/pipeline.js';
 import { reviewCases, showRejectDialog } from '../pages/review.js';
@@ -73,8 +73,12 @@ document.addEventListener('change', async event => {
 });
 document.addEventListener('input', event => {
   const el = event.target;
-  if (el.matches('[data-agent-prompt]')) { state.agentPrompt = el.value; return; }
-  if (el.matches('[data-agent-codepaths]')) { state.agentCodePaths = el.value; return; }
+  if (el.matches('[data-agent-prompt], [data-agent-codepaths]')) {
+    const before = hasAgentExtra();
+    state[el.matches('[data-agent-prompt]') ? 'agentPrompt' : 'agentCodePaths'] = el.value;
+    if (hasAgentExtra() !== before) paintAgentActions('analyze');
+    return;
+  }
   if (el.matches('[data-staged-note]')) { const u = state.uploads.find(x => x.uid === el.dataset.stagedNote); if (u) u.note = el.value; }
 });
 document.addEventListener('submit', async event => {
