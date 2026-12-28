@@ -102,14 +102,15 @@ function agentStatusLine(run, m) {
   if (job.kind === 'automation') return `Finished with ${esc(agent)}. ${nFiles ?? 0} proposed file${nFiles === 1 ? '' : 's'}. Nothing was installed or run.${usageText(job)}`;
   return `Finished with ${esc(agent)}. <button class="link-button" type="button" data-action="agent-insights" data-fid="insights">View the insights</button> · <a href="#/modules/${esc(m.id)}/review">Review queue</a>${draft != null ? ` (${Number(draft)} draft case${Number(draft) === 1 ? '' : 's'} waiting)` : ''}${usageText(job)}`;
 }
+export const hasAgentExtra = () => Boolean((state.agentPrompt ?? '').trim() || (state.agentCodePaths ?? '').trim());
 function agentPanelInner(m, kind) {
   const auto = kind === 'automation', run = state.agentRuns[runKey(m.id, kind)], job = run?.job, running = job?.status === 'running';
   const st = state.agentStatus, agents = st?.agents ?? [], choice = agentChoice(), busy = st?.busy, otherBusy = busy && !running;
   const canGo = can('agent.run', m.id), approved = state.cases.filter(isApproved).length;
   const nSel = [...state.intakeSel ?? []].filter(id => state.intake?.files?.some(f => f.id === id)).length, nFiles = state.intake?.files?.length ?? 0;
   const gate = auto ? proposeGate(m) : null, info = state.agentInfo[runKey(m.id, kind)];
+  const hasExtra = hasAgentExtra();
   const reason = gate?.text ?? (!choice ? '' : auto && !approved ? 'Approve at least one case first.' : !auto && !nFiles && !hasExtra ? 'Add files, a request or a code path first.' : otherBusy ? `Another agent job is already running${busy.moduleId ? ` (module ${busy.moduleId})` : ''}. Wait for it to finish.` : '');
-  const hasExtra = Boolean((state.agentPrompt ?? '').trim() || (state.agentCodePaths ?? '').trim());
   const label = auto ? 'Generate automation proposal' : `Analyse with ${choice ? agentName(choice) : 'agent'}`;
   const history = (state.agentJobs[m.id] ?? []).filter(j => j.kind === kind).slice(0, 5), files = job?.result?.files ?? [];
   return `<div class="panel-heading"><div><h2 id="ag-${kind}-title">${auto ? 'Generate automation proposal' : 'Analyse with your coding agent'}</h2><span class="tiny muted">${auto ? 'For a developer to review. Not installed or run automatically.' : "Reads this module's files and writes proposals for review."}</span></div>${job ? agentStatusBadge(job.status) : ''}</div>`
@@ -132,6 +133,12 @@ function agentPanelInner(m, kind) {
     + '</div>';
 }
 export const agentPanel = (m, kind) => `<section class="panel spaced-panel agent-panel" id="ag-${kind}-panel" aria-labelledby="ag-${kind}-title">${agentPanelInner(m, kind)}</section>`;
+// Refreshes only the start button and its hint, so the text box being typed in keeps its focus and cursor.
+export function paintAgentActions(kind) {
+  const old = $(`#ag-${kind}-panel .agent-actions`), m = currentModule(); if (!old || !m) return;
+  const next = document.createElement('template'); next.innerHTML = agentPanelInner(m, kind);
+  old.replaceWith($('.agent-actions', next.content));
+}
 export function paintAgent(kind) {
   const el = $(`#ag-${kind}-panel`), m = currentModule(); if (!el || !m) return;
   const fid = document.activeElement && el.contains(document.activeElement) ? document.activeElement.closest('[data-fid]')?.dataset.fid : null;

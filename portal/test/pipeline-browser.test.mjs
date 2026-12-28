@@ -171,6 +171,27 @@ test('Pipeline UI: readiness checklist, gates, setup, duplicates, retry and hist
   await expect(page.locator('.history-list')).toContainText('Added 2 rules, corrected 1 field');
   await shot(page, 'intake-pipeline');
 
+  // 4b. A module with no files still renders the agent panel, and typing a request or code path unlocks the button.
+  const noFiles = route => json(route, { files: [], insights: null });
+  await page.route('**/api/modules/*/intake', noFiles);
+  await page.route('**/api/modules/*/agent/jobs', route => json(route, []));
+  await page.goto(`${base}/${moduleHash}`);
+  await page.reload();
+  await page.goto(`${base}/${moduleHash}/intake`);
+  const analyse = agent.getByRole('button', { name: /^Analyse with Claude Code/ });
+  await expect(analyse).toBeDisabled();
+  await expect(agent).toContainText('Add files, a request or a code path first.');
+  const request = agent.getByLabel('Request for the agent');
+  await request.pressSequentially('Focus on discharge');
+  await expect(request).toHaveValue('Focus on discharge');
+  await expect(request).toBeFocused();
+  await expect(analyse).toBeEnabled();
+  await expect(agent).not.toContainText('Add files, a request or a code path first.');
+  await request.fill('');
+  await expect(analyse).toBeDisabled();
+  await agent.getByLabel('Code to read').fill('/srv/emr/src');
+  await expect(analyse).toBeEnabled();
+
   // 5. Readiness feature hides itself when the server has no endpoint (404 without an error body).
   // 6. Phone width: no horizontal page scroll on the pages that carry the checklist.
   await page.setViewportSize({ width: 390, height: 800 });
