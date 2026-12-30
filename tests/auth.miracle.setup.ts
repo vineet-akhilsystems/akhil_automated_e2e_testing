@@ -60,7 +60,8 @@ setup('log in to Miracle and save session', async ({ page }) => {
   await pick(page, 'ddlEntrySite', entrySite);
 
   loginStage = 'sign-in';
-  await page.locator('#btnvalid').click();
+  // The button was btnvalid in earlier builds and btnLogin in the current one.
+  await page.locator('#btnvalid, #btnLogin').click();
   await expect(page.locator('#txtPassword'), 'Login form should be gone after sign-in (wrong credentials?)').toBeHidden({ timeout: 60_000 });
 
   loginStage = 'session-save';

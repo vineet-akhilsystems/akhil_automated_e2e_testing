@@ -30,3 +30,4 @@ tmp/
 qa/*/*/results/.*
 ~$*
 portal.sqlite*
+qa/tools/ai-runner/out/

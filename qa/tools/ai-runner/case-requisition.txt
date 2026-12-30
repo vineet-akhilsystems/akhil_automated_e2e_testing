@@ -1,0 +1,4 @@
+Create a PO requisition for 10 of "1 MODULAR PLATE" with the remark "Agent Testing".
+Save it, then post it.
+Expect: Indent Posted Succeeded
+Expect: Indent status: Posted

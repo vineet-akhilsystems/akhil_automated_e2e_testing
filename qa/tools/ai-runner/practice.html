@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>Practice: PO Requisition</title>
+<style>body{font:15px system-ui;margin:30px;max-width:720px}input,button{font:inherit;padding:6px 10px;margin:4px 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:6px}#msg{color:#b00020;font-weight:600;min-height:22px}ul{list-style:none;padding:0;margin:0;border:1px solid #ccc;width:320px}li{padding:6px;cursor:pointer}.tag{background:#fff3cd;padding:6px}</style>
+<p class="tag">Practice page for trying the AI runner. It is not a real system.</p>
+<h2>PO Requisition</h2><div id="msg" role="status"></div>
+<p>Indent status: <b id="status">New</b></p>
+<label>Item <input id="item" placeholder="Search items by typing 3 characters" autocomplete="off"></label><ul id="list" hidden></ul>
+<label>Quantity <input id="qty"></label><br><label>Indent Remarks <input id="remarks"></label><br>
+<button id="add">Add Item</button> <button id="save">Save</button> <button id="post" hidden>Post</button> <button id="del">Delete</button>
+<table><thead><tr><th>Item Name</th><th>Quantity</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+const $=id=>document.getElementById(id), items=['1 MODULAR PLATE','1 MODULAR BOX','PARACIP-500'];
+const broken=new URLSearchParams(location.search).has('broken'); let chosen='';
+$('item').oninput=()=>{chosen='';const q=$('item').value.toLowerCase();$('list').innerHTML='';
+  if(q.length>=3)items.filter(i=>i.toLowerCase().includes(q)).forEach(i=>{const li=document.createElement('li');li.setAttribute('role','option');li.textContent=i;li.onclick=()=>{chosen=i;$('item').value=i;$('list').hidden=true};$('list').append(li)});
+  $('list').hidden=!$('list').children.length};
+$('add').onclick=()=>{if(!chosen){$('msg').textContent='Item not selected !';return}if(!(+$('qty').value>0)){$('msg').textContent='Quantity not Entered !';return}
+  $('rows').innerHTML+=`<tr><td>${chosen}</td><td>${+$('qty').value}</td></tr>`;$('msg').textContent='';chosen='';$('item').value=$('qty').value=''};
+$('save').onclick=()=>{if(!$('rows').children.length){$('msg').textContent='Item not defined !';return}
+  if(broken){$('msg').textContent='Error: Object reference not set to an instance of an object.';return}
+  $('msg').textContent='Record saved with PO Indent No: 26-1';$('status').textContent='Open';$('post').hidden=false};
+$('post').onclick=()=>{$('msg').textContent='Indent Posted Succeeded';$('status').textContent='Posted';$('post').hidden=true};
+$('del').onclick=()=>{$('rows').innerHTML='';$('msg').textContent='Deleted'};
+</script>

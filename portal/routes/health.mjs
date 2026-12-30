@@ -66,6 +66,14 @@ export default async function handle(ctx, rc) {
     return json(res, 201, await ctx.helpers.startAll({ moduleId: body.moduleId, environmentId: body.environmentId, name: typeof body.name === 'string' && body.name.trim() ? body.name.trim().slice(0, 120) : `CI run (${new Date().toLocaleString()})` }, user, { source: 'ci' }));
   }
 
+  if (route === '/api/run-display') {
+    if (req.method === 'GET') return json(res, 200, ctx.runDisplay.get());
+    if (req.method === 'PUT') {
+      check(acc.admin, 'Only an administrator can change how runs are shown.', 403);
+      return json(res, 200, ctx.runDisplay.save(await readJson(req)));
+    }
+  }
+
   if (route === '/api/notifications' || route === '/api/notifications/test') {
     check(acc.admin, 'Only an administrator can change run alerts.', 403);
     if (route === '/api/notifications' && req.method === 'GET') return json(res, 200, notifications.get());

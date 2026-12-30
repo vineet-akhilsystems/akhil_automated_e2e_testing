@@ -36,6 +36,8 @@ export default defineConfig({
     video: process.env.VIDEO ? 'retain-on-failure' : 'off',
     // SLOWMO=500 npm run test:headed  -> watch each step happen
     launchOptions: { slowMo: Number(process.env.SLOWMO ?? 0) },
+    // PW_CHANNEL=chrome uses an installed Chrome when the bundled Chromium is not available.
+    ...(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}),
   },
   projects: [
     // Listed first: the Playwright test agents (MCP server) use the first project as primary.

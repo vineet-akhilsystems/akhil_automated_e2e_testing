@@ -60,6 +60,17 @@ function paintHealth({ trend, summary, flaky, slowest }, compact) {
 
 // ---- Settings: run alerts and scheduled runs (administrators) ----------------------------------------------------------
 
+export const runDisplayShell = () => isAdmin() ? '<div class="panel" id="run-display-panel"><p class="muted">Loading run display…</p></div>' : '';
+
+export async function loadRunDisplay() {
+  const node = document.getElementById('run-display-panel'); if (!node) return;
+  try {
+    const { watchLive, available } = await api('/api/run-display');
+    node.innerHTML = `<h2>Watch automation live</h2><label class="flex"><input type="checkbox" id="watch-live" ${watchLive ? 'checked' : ''} ${available ? '' : 'disabled'}><span>Show the browser while automated runs click through the application</span></label>
+      <p class="form-help">${available ? 'The browser window opens on the computer running Test Studio. Steps are slowed and cases run one at a time, so runs take longer. Applies to runs that start after you change it.' : 'The computer running Test Studio has no screen, so the browser cannot be shown.'}</p>`;
+  } catch (error) { node.innerHTML = `<h2>Watch automation live</h2><p class="form-help">${esc(error.message)}</p>`; }
+}
+
 export const automationShell = () => isAdmin() ? '<div class="panel alert-panel" id="alerts-panel"><p class="muted">Loading run alerts…</p></div><div class="panel alert-panel" id="schedules-panel"><p class="muted">Loading scheduled runs…</p></div><div class="panel alert-panel" id="tickets-panel"><p class="muted">Loading defect tickets…</p></div>' : '';
 export function loadAutomationPanels() { loadAlerts(); loadSchedules(); loadTickets(); }
 

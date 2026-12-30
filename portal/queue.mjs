@@ -152,7 +152,9 @@ export function createQueue(store, dataDir, environments, launch = spawn, logger
     run.status = 'running'; run.startedAt = new Date().toISOString(); store.saveRun(run);
     const auth = run.kind === 'authentication';
     const planned = auth ? [] : Array.isArray(run.onlyCaseIds) && run.onlyCaseIds.length ? casesWithDependencies(run.cases, run.onlyCaseIds) : run.cases;
-    const workers = Math.max(1, options.workers ?? defaultWorkers());
+    // Watching live means one visible browser, slowed enough to follow. Login refreshes stay hidden.
+    const watching = !auth && Boolean(options.watchLive?.());
+    const workers = watching ? 1 : Math.max(1, options.workers ?? defaultWorkers());
     // Independent groups run in parallel processes; cases that consume each other's data stay together, in order.
     const sharded = auth ? [] : shardCases(planned, workers);
     const plan = sharded.length ? sharded : [[]];
@@ -177,9 +179,10 @@ export function createQueue(store, dataDir, environments, launch = spawn, logger
         PORTAL_RUN_DIR: sd, PORTAL_RUN_ROOT: dir, PORTAL_SHARD_INDEX: String(i), PORTAL_SHARD_COUNT: String(plan.length),
         PORTAL_REPORT_DIR: path.join(dir, 'report') + tag, PLAYWRIGHT_HTML_OUTPUT_DIR: path.join(dir, 'html') + tag,
         PORTAL_CASE_TIMEOUT_MS: caseTimeout, PORTAL_RETRIES: auth ? '0' : String(retries), PORTAL_A11Y: run.accessibility ? '1' : '',
-        PORTAL_AUTH_RUN: auth ? '1' : '', PAUSE_ON_FAIL: '', SLOWMO: '0', VIDEO: '', FORCE_COLOR: '0' };
+        PORTAL_AUTH_RUN: auth ? '1' : '', PAUSE_ON_FAIL: '', SLOWMO: watching ? '400' : '0', VIDEO: '', FORCE_COLOR: '0' };
     };
     const shardArgs = i => ['node_modules/@playwright/test/cli.js', 'test', '--config=playwright.config.ts',
+      ...(watching ? ['--headed'] : []),
       `--project=${auth ? loginSchema(environment?.productId)?.project ?? 'setup' : 'chromium'}`, '--workers=1',
       // Playwright treats file arguments as regex patterns: escape metacharacters so the path matches literally.
       ...(auth ? [] : [adapters[run.module.adapter].spec.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')]),

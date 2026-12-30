@@ -7,6 +7,7 @@ import { ROOT, adapters, check, textValue, validateCase, resolveCases, HttpError
 import { openStore } from '../store.mjs';
 import { pluginFor, plugins } from '../modules/index.mjs';
 import { createQueue } from '../queue.mjs';
+import { createRunDisplay } from '../run-display.mjs';
 import { TERMINAL } from '../quality.mjs';
 import { loginSchema } from '../environment-settings.mjs';
 import { normalizeAppVersion } from '../versioning.mjs';
@@ -64,7 +65,8 @@ export function createContext(options = {}) {
   const credentialsFor = e => e.managed ? settings.credentials(e.id)
     : Object.fromEntries(Object.entries(loginSchema(e.productId)?.fields ?? {}).map(([key, variable]) => [key, process.env[variable] ?? '']));
   // Alerts fire when a run ends; `notifications` is created below, before any run can finish.
-  const queue = createQueue(store, dataDir, environments, options.launch, logger, credentialsFor, { retries: options.retries, workers: options.workers, onFinish: run => notifications.runFinished(run), beforeStart: run => restampAutomationVersion(run) });
+  const runDisplay = createRunDisplay(store.db);
+  const queue = createQueue(store, dataDir, environments, options.launch, logger, credentialsFor, { retries: options.retries, workers: options.workers, watchLive: () => runDisplay.get().watchLive, onFinish: run => notifications.runFinished(run), beforeStart: run => restampAutomationVersion(run) });
   const reportJobs = createReportJobs({ store, dirFor: queue.dirFor, logger, ...options.reportJobOptions }); // reportJobOptions: test seam (build, maxRunning)
   const { principal, startSession, dropSessions, sessions, sessionId, sessionUser, LOCAL_USER, attempts: loginAttempts } = createSessions({ store, users, token });
   const audit = user => ({ user: user.username, at: now() });
@@ -301,6 +303,6 @@ export function createContext(options = {}) {
   const tickets = createTickets(store, { fetchImpl: options.fetch, logger, baseUrl: () => process.env.PORTAL_PUBLIC_URL ?? `http://127.0.0.1:${process.env.PORTAL_PORT ?? 4173}` });
   const schedules = createSchedules(store, { start: startScheduled, logger, users: () => store.users(), now: options.now });
   const helpers = { now, audit, credentialsFor, publicEnvironment, getModule, getProduct, productName, productList, envsFor, readinessFor, gateError, record, inModule, stampCase, reviewAfterContentChange, fourEyes, fourEyesActive, strictFor, mayApproveOwn, CONTENT_FIELDS, emptyToNull, sorted, caseContent, runScope, runEvent, getRun, visibleRun, summaryRun, createRun, startAll, sendPack };
-  return { config, options, dataDir, host, token, isLocalHost, lock, store, users, intake, agent, queue, notifications, schedules, tickets, reportJobs, knowledgeRoot, jobs, fixedAccounts, sessions: sessionsService, access: accessService, membership,
+  return { config, options, dataDir, host, token, isLocalHost, lock, store, users, intake, agent, queue, runDisplay, notifications, schedules, tickets, reportJobs, knowledgeRoot, jobs, fixedAccounts, sessions: sessionsService, access: accessService, membership,
     environments, settings, logger, layoutRoot, specRoot, helpers };
 }

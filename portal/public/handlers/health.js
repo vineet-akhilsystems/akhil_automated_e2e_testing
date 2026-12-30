@@ -1,6 +1,6 @@
 import { api } from '../api.js';
 import { toast } from '../components/widgets.js';
-import { loadAlerts, loadSchedules, loadTickets } from '../pages/health.js';
+import { loadAlerts, loadRunDisplay, loadSchedules, loadTickets } from '../pages/health.js';
 import { reload } from '../router.js';
 import { state } from '../state.js';
 
@@ -44,6 +44,13 @@ document.addEventListener('click', async event => {
     }
     if (action === 'schedule-delete') { await api(`/api/schedules/${button.dataset.id}`, 'DELETE'); toast('Schedule deleted.'); loadSchedules(); }
   } catch (error) { toast(error.message, true); loadAlerts(); }
+});
+
+document.addEventListener('change', async event => {
+  if (event.target?.id !== 'watch-live') return;
+  const watchLive = event.target.checked;
+  try { await api('/api/run-display', 'PUT', { watchLive }); toast(watchLive ? 'The next run opens a visible browser.' : 'Runs are hidden again.'); }
+  catch (error) { toast(error.message, true); loadRunDisplay(); }
 });
 
 document.addEventListener('change', event => {
