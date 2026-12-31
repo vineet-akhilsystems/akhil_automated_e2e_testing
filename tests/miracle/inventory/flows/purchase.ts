@@ -1,3 +1,4 @@
+import { enter } from '../entry';
 import { expect, type Frame, type Page } from '@playwright/test';
 import { P, STORE, openScreen, settle } from '../inventory.page';
 import type { Ctx, Step } from './types';
@@ -9,10 +10,11 @@ const today = () => new Date().toLocaleDateString('en-GB'); // dd/MM/yyyy
 export async function popup(page: Page, name: string) {
   let frame: Frame | undefined;
   await expect.poll(() => {
-    frame = page.frames().find(f => new RegExp(`/${name}(V26)?\\.aspx`, 'i').test(f.url()));
+    frame = page.frames().find(f => new RegExp(`/${name}[^/]*\\.aspx`, 'i').test(f.url()));
     return Boolean(frame);
   }, { message: `${name} window opens`, timeout: 90_000 }).toBe(true);
-  await frame!.waitForLoadState('networkidle');
+  // some windows keep a request open, so a quiet network is waited for only briefly
+  await frame!.waitForLoadState('networkidle', { timeout: 10_000 }).catch(() => {});
   return frame!;
 }
 
@@ -40,7 +42,7 @@ async function typeInto(at: Page | Frame, inputSelector: string, value: string) 
 async function searchPO(page: Page, poNo: string) {
   await page.locator(`${P}btnSearchPO`).click();
   const list = await popup(page, 'FindPurchaseOrder');
-  await list.locator('#txtNo').fill(poNo);
+  await enter(list.locator('#txtNo'), poNo);
   await list.locator('#btnSearch').click();
   const row = list.locator(`tr:has(> td:text-is("${poNo}"))`).last();
   await expect(row, `${poNo} is listed in Search PO`).toBeVisible({ timeout: 60_000 });
@@ -85,7 +87,7 @@ async function expectRequisitionNo(page: Page, requisition: string, defect: Ctx[
 async function generatePO({ page, c, target, done, defect }: Ctx) {
   const { item, quantity, rate, supplier } = c.input;
   await openScreen(page, 'Purchase', 'POFromIndent.aspx');
-  await page.locator(`${P}txtPOIndentNo`).fill(target);
+  await enter(page.locator(`${P}txtPOIndentNo`), target);
   await page.locator(`${P}btnSearchByPOIndentNo`).click();
   const line = page.locator(`${P}gvItem tr`, { hasText: item }).filter({ has: page.locator('[id$="_chkPOItem"]') });
   await expect(line, `${target} is listed as approved and without a PO`).toHaveCount(1, { timeout: 60_000 });
@@ -123,7 +125,7 @@ async function generatePO({ page, c, target, done, defect }: Ctx) {
   await settle(page);
   await done(`Entered rate ${rate}`);
 
-  await page.locator(`${P}txtRemarks`).fill(c.input.remarks);
+  await enter(page.locator(`${P}txtRemarks`), c.input.remarks);
   // Remarks posts back when it loses focus; pressing Save during that postback loses the save.
   await page.locator(`${P}txtRemarks`).press('Tab');
   await settle(page);
@@ -187,7 +189,7 @@ const grnGrid = (page: Page) => page.locator(`${P}gvItem`);
 
 async function loadGRN(page: Page, grnNo: string) {
   await openScreen(page, 'Purchase', 'grn.aspx');
-  await page.locator(`${P}txtGrnNo`).fill(grnNo);
+  await enter(page.locator(`${P}txtGrnNo`), grnNo);
   await page.locator(`${P}btnSearchByGrnNo`).click();
   await expect(grnGrid(page).locator('[id$="_txtqty"]'), `${grnNo} loads its line`).not.toHaveValue(/^(0(\.0+)?)?$/, { timeout: 60_000 });
   await settle(page);
@@ -203,7 +205,7 @@ async function saveGRN({ page, c, target, done }: Ctx) {
   const { item, quantity, rate, supplier, mrp, expiry_date: expiryDate, remarks } = c.input;
   const batchNo = `${c.input.batch_prefix}${target.replace(/\W/g, '')}`;
   await openScreen(page, 'Purchase', 'grn.aspx');
-  await page.locator(`${P}txtPurchaseNo`).fill(target);
+  await enter(page.locator(`${P}txtPurchaseNo`), target);
   await page.locator(`${P}btnSearchByPoNo`).click();
   await expect(grnGrid(page), `${target} can be received`).toContainText(item, { timeout: 60_000 });
   await expect(page.locator(`${P}ddlSupplier_Input`)).toHaveValue(supplier);
@@ -213,7 +215,7 @@ async function saveGRN({ page, c, target, done }: Ctx) {
   await grnGrid(page).locator('tr', { hasText: item }).locator('[id$="_ibtnBatch"]').click();
   const batch = await popup(page, 'ItemBatchDetails');
   const field = (name: string) => `[id$="_${name}"]`;
-  await batch.locator(field('txtBatchNo')).fill(batchNo);
+  await enter(batch.locator(field('txtBatchNo')), batchNo);
   await typeInto(batch, field('dtExpiryDate_dateInput'), expiryDate);
   await typeInto(batch, field('txtBoxMRP'), mrp);
   await expect(batch.locator(field('txtBoxTotalQty'))).toHaveValue(num(quantity));
@@ -224,11 +226,11 @@ async function saveGRN({ page, c, target, done }: Ctx) {
   await settle(page);
   await done(`Entered batch ${batchNo}, expiry ${expiryDate}, MRP ${mrp}`);
 
-  await page.locator(`${P}txtChallanNO`).fill(`DO-${batchNo}`);
+  await enter(page.locator(`${P}txtChallanNO`), `DO-${batchNo}`);
   await typeInto(page, `${P}dtChallanDate_dateInput`, today());
-  await page.locator(`${P}txtBillNo`).fill(`INV-${batchNo}`);
+  await enter(page.locator(`${P}txtBillNo`), `INV-${batchNo}`);
   await expect.poll(async () => Number(await page.locator(`${P}txtBillAmount`).inputValue()), { message: 'Bill amount is filled from the lines' }).toBeGreaterThan(0);
-  await page.locator(`${P}txtNarration`).fill(remarks);
+  await enter(page.locator(`${P}txtNarration`), remarks);
   await page.locator(`${P}txtNarration`).press('Tab');
   await settle(page);
   await done('Entered delivery order, challan date, invoice number and remarks');

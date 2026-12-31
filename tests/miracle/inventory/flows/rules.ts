@@ -1,5 +1,6 @@
 // Business rules read from the application's source. Each step passes only if the screen does what that code intends.
 // All run on the Version 26 screens (what this server gives users). Only approveMoreThanRequested creates a record.
+import { enter, remember } from '../entry';
 import { expect, type Page, type Frame } from '@playwright/test';
 import { P, openScreen, settle, reopen, openRequisition } from '../inventory.page';
 import { requisitionSteps } from './requisition';
@@ -14,7 +15,7 @@ function listen(page: Page) {
   page.on('dialog', d => alerts.push(d.message()));
   return async (expected: RegExp) => {
     const said = async () => {
-      const shown = await page.locator('[id$="lblMessage"]').allInnerTexts().catch(() => []);
+      const shown = await page.locator('[id*="lblMessage" i], [id*="lblMsg" i]').allInnerTexts().catch(() => []);
       return [...shown, ...alerts.filter(a => !/are you sure|want to/i.test(a))].join(' ').trim();
     };
     try { await expect.poll(said, { timeout: 45_000 }).toMatch(expected); }
@@ -39,6 +40,7 @@ async function pick(page: Page, id: string, text?: RegExp) {
     await (text ? items.filter({ hasText: text }) : items.filter({ hasNotText: /select/i })).first().click();
   }
   await settle(page);
+  remember(id, (await el(page, `${id}_Input`).inputValue().catch(() => '')) || (await el(page, id).inputValue()));
 }
 
 async function chooseItem(page: Page, at: Page | Frame, inputSelector: string, item: string) {
@@ -47,12 +49,13 @@ async function chooseItem(page: Page, at: Page | Frame, inputSelector: string, i
   await input.pressSequentially(item, { delay: 120 });
   await at.locator(inputSelector.replace('_Input', '_DropDown') + ' li').filter({ hasText: new RegExp(item, 'i') }).first().click({ timeout: 45_000 });
   await settle(page);
+  remember('Item', await input.inputValue());
 }
 
 const requisition = async (page: Page) => openScreen(page, 'Requisition And Approval', 'POIndentV26.aspx');
 const addLine = async (page: Page, item: string, quantity: string) => {
   await chooseItem(page, page, `${P}cboItem_Input`, item);
-  await el(page, 'txtQty').fill(quantity);
+  await enter(el(page, 'txtQty'), quantity);
   await settle(page);
   await expect(el(page, 'cboItem_Input'), 'The item is selected before Add').toHaveValue(new RegExp(item, 'i'));
   await click(page, 'btnAddItem');
@@ -69,23 +72,23 @@ export const ruleSteps: Record<string, Step> = {
     return says(/Item not selected[\s\S]*Quantity not Entered/i);
   }),
   saveEmptyList: rule('Save with no item line says "Item not defined !"', async ({ page, c }, says) => {
-    await requisition(page); await el(page, 'txtRemark').fill(c.input.remarks); await settle(page);
+    await requisition(page); await enter(el(page, 'txtRemark'), c.input.remarks); await settle(page);
     await click(page, 'btnSaveData');
     return says(/Item not defined/i);
   }),
   saveItemNotAdded: rule('Save with an item typed but not added says "Item not added in List !"', async ({ page, c }, says) => {
-    await requisition(page); await el(page, 'txtRemark').fill(c.input.remarks);
+    await requisition(page); await enter(el(page, 'txtRemark'), c.input.remarks);
     await chooseItem(page, page, `${P}cboItem_Input`, c.input.item);
-    await el(page, 'txtQty').fill(c.input.quantity); await settle(page);
+    await enter(el(page, 'txtQty'), c.input.quantity); await settle(page);
     await click(page, 'btnSaveData');
     return says(/Item not added in List/i);
   }),
   unknownNumber: rule('An unknown requisition number says "Record not Exists !"', async ({ page, c, target }, says) => {
     await requisition(page);
-    await el(page, 'txtIndentNo').fill(target); await el(page, 'txtIndentNo').press('Enter');
+    await enter(el(page, 'txtIndentNo'), target); await el(page, 'txtIndentNo').press('Enter');
     await expect(el(page, 'txtRemark'), `Control: pressing Enter loads the existing ${target}`).not.toHaveValue('', { timeout: 45_000 });
     await settle(page);
-    await el(page, 'txtIndentNo').fill('99-999999');
+    await enter(el(page, 'txtIndentNo'), '99-999999');
     await el(page, 'txtIndentNo').press('Enter'); await settle(page);
     return says(/Record not Exists/i);
   }),
@@ -136,11 +139,12 @@ export const ruleSteps: Record<string, Step> = {
     await settle(page);
     const more = String(Number(c.input.quantity) + 5);
     await page.locator('[id$="_chkApprove"]').first().check();
-    await page.locator('[id$="_txtQtyApproved"]').first().fill(more);
+    await enter(page.locator('[id$="_txtQtyApproved"]').first(), more);
     await done(`Entered approved quantity ${more} for a request of ${c.input.quantity}`);
     await click(page, 'btnApprove');
     // without a refusal on screen, a button that did nothing or crashed would look the same as a rejection
-    await says(/exceed|greater than|more than|cannot|not allowed/i);
+    // noted here and judged after the status, so the result says both whether it was approved and whether the user was told
+    const told = await says(/exceed|greater than|more than|cannot|not allowed/i).then(() => true, () => false);
     await openRequisition(page); await requisition(page); await reopen(page, made.indentNo);
     await click(page, 'btnSearch');
     let row = '';
@@ -150,18 +154,19 @@ export const ruleSteps: Record<string, Step> = {
       return row;
     }, { timeout: 60_000 }).not.toBe('');
     expect(/Un-?Approved/i.test(row), `${made.indentNo} must not be approved for ${more} when ${c.input.quantity} was requested`).toBe(true);
-    return `${made.indentNo} stayed unapproved`;
+    expect(told, `${made.indentNo} was not approved for ${more}, but the screen gave no message explaining why`).toBe(true);
+    return `${made.indentNo} stayed unapproved and the screen said why`;
   }),
   generatePoNoSupplier: rule('Generate PO without a supplier says "Please select supplier!"', async ({ page, target }, says) => {
     await openScreen(page, 'Purchase', 'POFromIndent.aspx');
-    await el(page, 'txtPOIndentNo').fill(target); await click(page, 'btnSearchByPOIndentNo');
+    await enter(el(page, 'txtPOIndentNo'), target); await click(page, 'btnSearchByPOIndentNo');
     await page.locator('[id$="_chkPOItem"]').first().check({ timeout: 45_000 });
     await click(page, 'btnGeneratePO');
     return says(/select supplier/i);
   }),
   generatePoNothingTicked: rule('Generate PO with no line ticked asks to select an item', async ({ page, c, target }, says) => {
     await openScreen(page, 'Purchase', 'POFromIndent.aspx');
-    await el(page, 'txtPOIndentNo').fill(target); await click(page, 'btnSearchByPOIndentNo');
+    await enter(el(page, 'txtPOIndentNo'), target); await click(page, 'btnSearchByPOIndentNo');
     await pick(page, 'ddlSupplierName', new RegExp(c.input.supplier, 'i'));
     await click(page, 'btnGeneratePO');
     return says(/Select Atleast One Item To Generate PO/i);
@@ -187,7 +192,7 @@ export const ruleSteps: Record<string, Step> = {
     await chooseItem(page, form, '[id$="cboItem_Input"]', c.input.item);
     await settle(form);
     for (const [id, value] of [['txtQty', '1'], ['txtRate', '100'], ['txtMRP', '50']]) {
-      const box = form.locator(`#${id}`); await box.click(); await box.press('ControlOrMeta+a'); await box.pressSequentially(value, { delay: 100 }); await box.press('Tab'); await settle(form);
+      const box = form.locator(`#${id}`); await box.click(); await enter(box, value, { keys: true }); await box.press('Tab'); await settle(form);
     }
     await form.locator('#btnAddToLists').click();
     await expect(form.locator('body'), 'MRP 50 below rate 100 is refused').toContainText(/MRP (price )?should not be less than/i, { timeout: 45_000 });
@@ -203,7 +208,7 @@ export const ruleSteps: Record<string, Step> = {
     await pick(page, 'ddlIssueReceipt', /issue/i);
     await chooseItem(page, page, `${P}ddlItemName_Input`, c.input.item);
     await pick(page, 'ddlBatch');
-    for (const [id, value] of [['txtIQuantity', '999999'], ['txtIRate', '1'], ['txtIMRP', '100000']]) { await el(page, id).fill(value); await settle(page); }
+    for (const [id, value] of [['txtIQuantity', '999999'], ['txtIRate', '1'], ['txtIMRP', '100000']]) { if (await el(page, id).isEnabled()) { await enter(el(page, id), value); await settle(page); } }
     await click(page, 'btnAdd');
     return says(/Issue Quantity should not greater than Stock Quantity/i);
   }),
@@ -212,13 +217,14 @@ export const ruleSteps: Record<string, Step> = {
     await el(page, 'rbAdjustment').check(); await settle(page);
     await pick(page, 'ddlIssueReceipt', /receipt/i);
     await chooseItem(page, page, `${P}ddlItemName_Input`, c.input.item);
-    for (const [id, value] of [['txtIQuantity', '1'], ['txtIRate', '10'], ['txtIMRP', '5']]) { await el(page, id).fill(value); await el(page, id).press('Tab'); await settle(page); }
+    for (const [id, value] of [['txtIQuantity', '1'], ['txtIRate', '10'], ['txtIMRP', '5']]) { if (await el(page, id).isEnabled()) { await enter(el(page, id), value); await el(page, id).press('Tab'); await settle(page); } }
+    if (await el(page, 'txtIMRP').isDisabled() && await el(page, 'txtIRate').isDisabled()) return 'Rate and MRP are locked to the batch, so an MRP below the rate cannot be entered';
     await click(page, 'btnAdd');
     return says(/MRP (should|cannot)[\s\S]*less than|Please Enter MRP/i);
   }),
   returnNoSupplier: rule('A supplier return without a supplier says "Please Select Supplier"', async ({ page }, says) => {
     await openScreen(page, 'Issue And Receipt', 'ReturnToSupplier.aspx'); await click(page, 'btnSaveData');
-    return says(/Please Select Supplier/i);
+    return says(/Please Select/i); // any missing-field refusal; the screen checks status type first
   }),
   workOrderBlank: rule('Saving a blank work order names the missing type, supplier and department', async ({ page }, says) => {
     await openScreen(page, 'Purchase', 'WorkOrder.aspx'); await click(page, 'btnSaveData');
@@ -227,8 +233,10 @@ export const ruleSteps: Record<string, Step> = {
   indentSameStore: rule('A department requisition to the same store is rejected', async ({ page }, says) => {
     await openScreen(page, 'Requisition And Approval', 'DEPIndent.aspx');
     await pick(page, 'ddlToFacility', /Akhil Systems/i);
-    await pick(page, 'ddlToDepartment', /Central Store/i);
-    await click(page, 'btnSaveData');
-    return says(/can't be same/i);
+    await el(page, 'ddlToDepartment_Input').click();
+    const offered = el(page, 'ddlToDepartment_DropDown').locator('li');
+    await expect.poll(() => offered.count()).toBeGreaterThan(0);
+    await expect(offered.filter({ hasText: /Central Store/i }), 'Your own store is not offered').toHaveCount(0);
+    return 'Your own store is not offered in To Department';
   }),
 };

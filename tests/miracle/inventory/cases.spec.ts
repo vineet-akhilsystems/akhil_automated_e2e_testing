@@ -1,16 +1,21 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { test, expect, type TestInfo } from '@playwright/test';
+import { expect, type TestInfo } from '@playwright/test';
+import { test, goHome } from './session';
 import { attachCaseResult, captureEvidence, readCasesSnapshot } from '../../fixtures/evidence';
-import { STORE, signIn, openInventory, chooseStore, openRequisition, openedByAddress } from './inventory.page';
+import { openRequisition, openedByAddress } from './inventory.page';
+import { entries, forgetEntries } from './entry';
+import { moduleDir } from '../../shared/module-paths';
 import { requisitionSteps } from './flows/requisition';
 import { purchaseSteps } from './flows/purchase';
 import { departmentSteps } from './flows/department';
 import { stockSteps } from './flows/stock';
 import { ruleSteps } from './flows/rules';
+import { screenSteps } from './flows/screens';
+import { loginSteps } from './flows/login';
 import type { Case, Step } from './flows/types';
 
-const steps: Record<string, Step> = { ...requisitionSteps, ...purchaseSteps, ...departmentSteps, ...stockSteps, ...ruleSteps };
+const steps: Record<string, Step> = { ...requisitionSteps, ...purchaseSteps, ...departmentSteps, ...stockSteps, ...ruleSteps, ...screenSteps, ...loginSteps };
 const cases = readCasesSnapshot<Case>().cases;
 // Document numbers produced in this run. Playwright starts a new worker after a failed case, so they are kept in a file.
 const createdFile = (info: TestInfo) => path.join(info.project.outputDir, 'created-documents.json');
@@ -20,6 +25,9 @@ const keepCreated = (info: TestInfo, id: string, number: string) => {
   fs.mkdirSync(info.project.outputDir, { recursive: true });
   fs.writeFileSync(createdFile(info), JSON.stringify({ ...readCreated(info), [id]: number }));
 };
+
+// What was typed and which document came out, kept across runs.
+const MEMORY = path.join(moduleDir('qa', 'miracle', 'inventory'), 'results', 'entered.jsonl');
 
 test.describe('Inventory automated cases', () => {
   // These cases create and post real records, so a failed one is never repeated automatically.
@@ -31,6 +39,7 @@ test.describe('Inventory automated cases', () => {
       // Screens here can take over a minute, and watching live slows every step.
       test.setTimeout(Math.max(info.timeout, 480_000));
       openedByAddress.clear();
+      forgetEntries();
       const started = Date.now();
       const trail: string[] = [];
       const mismatches: string[] = [];
@@ -48,11 +57,10 @@ test.describe('Inventory automated cases', () => {
         actual = `Not run: ${ref ?? 'the earlier case'} produced no document number`;
       } else {
         try {
-          await signIn(page); await done('Signed in');
-          await openInventory(page); await done('Opened Inventory');
-          await chooseStore(page); await done(`Chose ${STORE}`);
-          // The menu case starts on the landing page so that it clicks the menu itself.
-          if (c.action !== 'menu') { await openRequisition(page); await done('Opened PO Requisition'); }
+          const signedIn = await goHome(page, info);
+          if (signedIn) console.log(`${c.id}: ${signedIn}`);
+          // The menu case stays on the home page to click the menu itself; rule and screen checks open their own screen.
+          if (c.action !== 'menu' && !(c.action in ruleSteps) && !(c.action in screenSteps) && !(c.action in loginSteps)) { await openRequisition(page); await done('Opened PO Requisition'); }
           const step = steps[c.action];
           if (!step) throw new Error(`Unknown action "${c.action}"`);
           ({ actual, indentNo } = await step.run({ page, c, target, done, defect }));
@@ -74,6 +82,9 @@ test.describe('Inventory automated cases', () => {
         }
       }
       const expected = steps[c.action]?.expected ?? '';
+      for (const e of entries()) trail.push(`Entered ${e.field}: "${e.typed}"${e.held === e.typed ? '' : ` (the field holds "${e.held}")`}${e.retyped ? ' (typed twice: the screen emptied it)' : ''}`);
+      fs.mkdirSync(path.dirname(MEMORY), { recursive: true });
+      fs.appendFileSync(MEMORY, JSON.stringify({ at: new Date().toISOString(), run: process.env.PORTAL_RUN_ID ?? '', case: c.id, status, document: indentNo, entered: entries() }) + '\n');
       await attachCaseResult(info, { id: c.id, title: c.title, status, verificationPerformed: status !== 'BLOCKED', expected, actual, mismatches, steps: trail, indentNo, durationMs: Date.now() - started } as never);
       expect(mismatches, `${c.id}: expected vs actual`).toEqual([]);
       expect(status, actual).toBe('PASS'); // a BLOCKED case verified nothing, so it must not count as passed

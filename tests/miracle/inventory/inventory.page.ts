@@ -13,7 +13,7 @@ const need = (name: string) => {
 // runs only; test runs read MIRACLE_TEST_USER / MIRACLE_TEST_PASS from the environment the portal was started with.
 export async function signIn(page: Page) {
   await page.context().clearCookies();
-  await page.goto('/Login.aspx');
+  await page.goto(new URL('/Login.aspx', process.env.BASE_URL ?? 'http://10.0.7.7:847').href);
   await page.locator('#txtUserID').fill(need('MIRACLE_TEST_USER'));
   await page.locator('#txtPassword').fill(need('MIRACLE_TEST_PASS'));
   await page.locator('#txtPassword').press('Tab');
@@ -116,7 +116,8 @@ export async function openRequisition(page: Page) {
 export async function settle(at: Page | Frame) {
   await new Promise(r => setTimeout(r, 800)); // AutoPostBack is raised on a timer
   await at.waitForFunction(() => !(window as any).Sys?.WebForms?.PageRequestManager?.getInstance()?.get_isInAsyncPostBack(), null, { timeout: 90_000 });
-  await at.waitForLoadState('networkidle');
+  // a quiet network is best effort: some windows keep a request open
+  await at.waitForLoadState('networkidle', { timeout: 10_000 }).catch(() => {});
 }
 
 export const grid = (page: Page) => page.locator('[id^="ctl00_ContentPlaceHolder1_gvStore"]').first();

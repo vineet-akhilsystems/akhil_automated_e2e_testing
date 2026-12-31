@@ -1,0 +1,58 @@
+{"at":"2026-12-31T07:41:06.634Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-101","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:41:28.618Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-102","status":"PASS","document":"","entered":[{"field":"txtRemark","typed":"Agent Testing INV-102","held":"Agent Testing INV-102"}]}
+{"at":"2026-12-31T07:42:42.032Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-103","status":"FAIL","document":"","entered":[{"field":"txtRemark","typed":"Agent Testing INV-103","held":"Agent Testing INV-103"},{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"10","held":"10"}]}
+{"at":"2026-12-31T07:44:06.695Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-104","status":"FAIL","document":"26-2719","entered":[{"field":"txtIndentNo","typed":"26-2719","held":"26-2719"},{"field":"txtIndentNo","typed":"99-999999","held":"99-999999"}]}
+{"at":"2026-12-31T07:44:29.643Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-105","status":"FAIL","document":"26-2719","entered":[]}
+{"at":"2026-12-31T07:45:32.814Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-106","status":"FAIL","document":"","entered":[{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"10","held":"10"},{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"10","held":"10"}]}
+{"at":"2026-12-31T07:45:46.400Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-107","status":"PASS","document":"26-2719","entered":[]}
+{"at":"2026-12-31T07:45:49.669Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-108","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:49:07.922Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-109","status":"FAIL","document":"","entered":[{"field":"txtQty","typed":"10","held":"10"},{"field":"txtRemark","typed":"Agent Testing INV-109","held":"Agent Testing INV-109"},{"field":"txtQtyApproved","typed":"15","held":"15"}]}
+{"at":"2026-12-31T07:49:18.106Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-110","status":"PASS","document":"26-2719","entered":[{"field":"txtPOIndentNo","typed":"26-2719","held":"26-2719"}]}
+{"at":"2026-12-31T07:49:25.587Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-111","status":"PASS","document":"26-2719","entered":[{"field":"txtPOIndentNo","typed":"26-2719","held":"26-2719"},{"field":"ddlSupplierName","typed":"A to Z ID TECHNOLOGIES","held":"A to Z ID TECHNOLOGIES"}]}
+{"at":"2026-12-31T07:49:29.749Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-112","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:49:45.559Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-113","status":"PASS","document":"","entered":[{"field":"ddlSupplier","typed":"A to Z ID TECHNOLOGIES","held":"A to Z ID TECHNOLOGIES"}]}
+{"at":"2026-12-31T07:50:28.342Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-114","status":"PASS","document":"","entered":[{"field":"ddlSupplier","typed":"A to Z ID TECHNOLOGIES","held":"A to Z ID TECHNOLOGIES"},{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"1","held":"1"},{"field":"txtRate","typed":"100","held":"100"},{"field":"txtMRP","typed":"50","held":"50"}]}
+{"at":"2026-12-31T07:50:32.519Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-115","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:50:46.565Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-116","status":"PASS","document":"","entered":[{"field":"ddlIssueReceipt","typed":"Issue(Deduct)","held":"Issue(Deduct)"},{"field":"Item","typed":"PARACIP-500 MG TAB","held":"PARACIP-500 MG TAB"},{"field":"ddlBatch","typed":"1212","held":"1212"},{"field":"txtIQuantity","typed":"999999","held":"999999"}]}
+{"at":"2026-12-31T07:50:57.623Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-117","status":"PASS","document":"","entered":[{"field":"ddlIssueReceipt","typed":"Receipt(Add)","held":"Receipt(Add)"},{"field":"Item","typed":"PARACIP-500 MG TAB","held":"PARACIP-500 MG TAB"},{"field":"txtIQuantity","typed":"1","held":"1"}]}
+{"at":"2026-12-31T07:51:00.912Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-118","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:52:41.973Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-119","status":"FAIL","document":"","entered":[]}
+{"at":"2026-12-31T07:52:49.022Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-120","status":"PASS","document":"","entered":[{"field":"ddlToFacility","typed":"Akhil Systems Pvt. Ltd.","held":"Akhil Systems Pvt. Ltd."}]}
+{"at":"2026-12-31T07:53:11.727Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-121","status":"PASS","document":"","entered":[{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"0","held":"0"}]}
+{"at":"2026-12-31T07:53:35.079Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-122","status":"FAIL","document":"","entered":[{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"-5","held":"5"}]}
+{"at":"2026-12-31T07:54:02.980Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-123","status":"PASS","document":"","entered":[{"field":"Item","typed":"1 MODULAR PLATE","held":"1 MODULAR PLATE"},{"field":"txtQty","typed":"abc","held":"","retyped":true}]}
+{"at":"2026-12-31T07:54:22.269Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-124","status":"PASS","document":"","entered":[{"field":"txtQty","typed":"10","held":"10"}]}
+{"at":"2026-12-31T07:54:40.898Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-125","status":"PASS","document":"","entered":[{"field":"txtRemark","typed":"<b>Agent Testing</b>","held":"<b>Agent Testing</b>"}]}
+{"at":"2026-12-31T07:54:43.246Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-126","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:54:45.981Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-127","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:55:33.079Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-128","status":"FAIL","document":"","entered":[]}
+{"at":"2026-12-31T07:55:37.016Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-129","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:56:23.184Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-130","status":"FAIL","document":"","entered":[]}
+{"at":"2026-12-31T07:57:10.269Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-131","status":"FAIL","document":"","entered":[]}
+{"at":"2026-12-31T07:57:13.421Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-132","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:15.466Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-133","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:17.573Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-134","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:19.517Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-135","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:21.685Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-136","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:23.836Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-137","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:26.033Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-138","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:27.965Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-139","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:30.342Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-140","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:36.786Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-141","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:43.308Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-142","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:50.019Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-143","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:57:56.295Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-144","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:03.234Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-145","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:09.643Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-146","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:27.706Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-147","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:34.042Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-148","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:40.621Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-149","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:46.922Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-150","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:51.199Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-151","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:54.207Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-152","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:58:58.593Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-153","status":"PASS","document":"","entered":[{"field":"txtUserID","typed":"agent.nobody","held":"agent.nobody"}]}
+{"at":"2026-12-31T07:59:03.322Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-154","status":"PASS","document":"","entered":[{"field":"txtUserID","typed":"agent.nobody","held":"agent.nobody"}]}
+{"at":"2026-12-31T07:59:08.057Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-155","status":"PASS","document":"","entered":[{"field":"txtUserID","typed":"agent' OR '1'='1","held":"agent' OR '1'='1"}]}
+{"at":"2026-12-31T07:59:12.806Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-156","status":"PASS","document":"","entered":[{"field":"txtUserID","typed":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","held":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}]}
+{"at":"2026-12-31T07:59:14.841Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-157","status":"PASS","document":"","entered":[]}
+{"at":"2026-12-31T07:59:17.127Z","run":"5c207fa6-469d-49c9-8514-5369669180b4","case":"INV-158","status":"PASS","document":"","entered":[]}

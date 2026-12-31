@@ -5,16 +5,52 @@ import { productName } from './workspace.js';
 import { can, isAdmin } from '../permissions.js';
 import { state } from '../state.js';
 import { aiPanelShell, loadAiPanel } from './ai-settings.js';
-import { automationShell, loadAutomationPanels, loadRunDisplay, runDisplayShell } from './health.js';
+import { integrationsShell, loadAutomationPanels, loadRunDisplay, runDisplayShell, schedulesShell } from './health.js';
+
+// One section at a time. admin: only administrators can change what it holds, so others do not see it.
+const SECTIONS = [
+  { key: 'start', label: 'Get started' },
+  { key: 'logins', label: 'Logins' },
+  { key: 'runs', label: 'Running tests', admin: true },
+  { key: 'ai', label: 'AI', admin: true },
+  { key: 'integrations', label: 'Integrations', admin: true },
+  { key: 'schedules', label: 'Schedules', admin: true },
+];
+
+/** Each step is read from what the workspace already holds, so it is never ticked by hand. */
+const setupSteps = () => [
+  { title: 'Add a login profile', help: 'The test website, user name and password.', done: state.data.environments.length > 0, href: '#/settings/logins' },
+  { title: 'Sign in to the application', help: 'Refresh the application login on the profile.', done: state.data.environments.some(e => e.session === 'saved'), href: '#/settings/logins' },
+  { title: 'Have a module with automation', help: 'Automation is what runs your test cases.', done: state.data.modules.some(m => m.adapter), href: '#/modules' },
+  { title: 'Finish a first automated run', help: 'Choose a module and Run cases.', done: state.data.runs.some(r => r.mode === 'automated' && r.status === 'passed'), href: '#/modules' },
+];
+
+const getStarted = steps => '<div class="panel"><h2>Set up in four steps</h2><ol class="setup-steps">'
+  + steps.map(s => `<li class="${s.done ? 'done' : ''}"><span class="setup-mark" aria-hidden="true">${s.done ? '✓' : ''}</span><div><strong>${esc(s.title)}</strong><p class="form-help">${esc(s.help)}</p></div>${s.done ? '<span class="tiny muted">Done</span>' : `<a class="button-link" href="${s.href}">Open</a>`}</li>`).join('')
+  + '</ol></div>';
+
+const loginsSection = () => '<div class="info-strip">'+icon('info')+'<div><strong>Shared workspace profiles</strong><p>Give each team member or test role a separate profile. Everyone with workspace access can use these profiles; they are not private user accounts. Passwords are encrypted on the server and never returned to the browser.</p><p>Login for ' + esc(productName()) + ' uses a username and password plus ' + esc(loginFieldsFor(state.productId).map(([, label]) => label.toLowerCase()).join(', ')) + '. Other websites and SSO/OTP flows need a compatible automation adapter.</p></div></div>'
+  + environmentsPage(true)
+  + '<div class="panel settings-guide"><h2>Run automation from the UI</h2><ol><li>Add or edit a login profile here.</li><li>Refresh application login and wait for success.</li><li>Open Module library, choose a module with automation connected and Run cases.</li><li>Select Automated browser run, your profile and cases, then Create run.</li><li>Use Test runs to view progress, cancel a run and download results or evidence.</li></ol><a href="#/modules">Open Module library</a></div>';
+
+const later = (load, html) => (setTimeout(load, 0), html);
+const BODY = {
+  start: () => getStarted(setupSteps()),
+  logins: loginsSection,
+  runs: () => later(loadRunDisplay, runDisplayShell()),
+  ai: () => later(loadAiPanel, aiPanelShell()),
+  integrations: () => later(loadAutomationPanels, integrationsShell()),
+  schedules: () => later(loadAutomationPanels, schedulesShell()),
+};
 
 export function settingsPage() {
-  return heading(`${productName()} configuration`, 'Settings', 'Named application login profiles for developers, BAs and QA.', isAdmin() ?'<button class="primary" data-action="new-environment">'+icon('plus')+' Add login profile</button>' : '')
-    + '<div class="info-strip">'+icon('info')+'<div><strong>Shared workspace profiles</strong><p>Give each team member or test role a separate profile. Everyone with workspace access can use these profiles; they are not private user accounts. Passwords are encrypted on the server and never returned to the browser.</p><p>Login for ' + esc(productName()) + ' uses a username and password plus ' + esc(loginFieldsFor(state.productId).map(([, label]) => label.toLowerCase()).join(', ')) + '. Other websites and SSO/OTP flows need a compatible automation adapter.</p></div></div>'
-    + environmentsPage(true)
-    + runDisplayShell() + (setTimeout(loadRunDisplay, 0), '')
-    + automationShell() + (setTimeout(loadAutomationPanels, 0), '')
-    + aiPanelShell() + (setTimeout(loadAiPanel, 0), '')
-    + '<div class="panel settings-guide"><h2>Run automation from the UI</h2><ol><li>Add or edit a login profile here.</li><li>Refresh application login and wait for success.</li><li>Open Module library, choose a module with automation connected and Run cases.</li><li>Select Automated browser run, your profile and cases, then Create run.</li><li>Use Test runs to view progress, cancel a run and download results or evidence.</li></ol><a href="#/modules">Open Module library</a></div>';
+  const shown = SECTIONS.filter(x => !x.admin || isAdmin());
+  const steps = setupSteps(), done = steps.filter(x => x.done).length;
+  const current = shown.find(x => x.key === state.route[1])?.key ?? 'logins';
+  return heading(`${productName()} configuration`, 'Settings', 'Set up how Test Studio signs in, runs your tests and tells you about them.', isAdmin() && current === 'logins' ? '<button class="primary" data-action="new-environment">'+icon('plus')+' Add login profile</button>' : '')
+    + '<div class="settings-layout"><nav class="settings-nav" aria-label="Settings sections">'
+    + shown.map(x => `<a href="#/settings/${x.key}"${x.key === current ? ' aria-current="page"' : ''}>${x.label}${x.key === 'start' ? ` <span class="settings-count">${done}/${steps.length}</span>` : ''}</a>`).join('')
+    + `</nav><div class="settings-body">${BODY[current]()}</div></div>`;
 }
 // Login fields per product, in dialog order (server side: LOGIN_SCHEMAS in portal/environment-settings.mjs).
 export const LOGIN_FIELDS = {

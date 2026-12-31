@@ -71,8 +71,10 @@ export async function loadRunDisplay() {
   } catch (error) { node.innerHTML = `<h2>Watch automation live</h2><p class="form-help">${esc(error.message)}</p>`; }
 }
 
-export const automationShell = () => isAdmin() ? '<div class="panel alert-panel" id="alerts-panel"><p class="muted">Loading run alerts…</p></div><div class="panel alert-panel" id="schedules-panel"><p class="muted">Loading scheduled runs…</p></div><div class="panel alert-panel" id="tickets-panel"><p class="muted">Loading defect tickets…</p></div>' : '';
 export function loadAutomationPanels() { loadAlerts(); loadSchedules(); loadTickets(); }
+const adminPanel = (id, loading) => `<div class="panel alert-panel" id="${id}"><p class="muted">${loading}</p></div>`;
+export const integrationsShell = () => isAdmin() ? adminPanel('alerts-panel', 'Loading run alerts…') + adminPanel('tickets-panel', 'Loading defect tickets…') : '';
+export const schedulesShell = () => isAdmin() ? adminPanel('schedules-panel', 'Loading scheduled runs…') : '';
 
 const WHEN = [['failures', 'Only when a run has failures, errors or flaky cases'], ['always', 'After every automated run'], ['never', 'Never (alerts off)']];
 export async function loadAlerts() {

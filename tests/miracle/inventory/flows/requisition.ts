@@ -1,3 +1,4 @@
+import { enter } from '../entry';
 import { expect } from '@playwright/test';
 import { P, openRequisition, menuLink, hoverMenu, expectLine, findInSearch, reopen, openScreen, settle } from '../inventory.page';
 import type { Ctx, Step } from './types';
@@ -9,8 +10,8 @@ async function save({ page, c, done, defect }: Ctx) {
   await page.locator(`${P}cboItem_DropDown li`).filter({ has: page.locator('td', { hasText: new RegExp(`^\\s*${c.input.item}\\s*$`, 'i') }) }).first().click();
   // Choosing the item posts back and redraws the fields, so anything typed before that finishes is lost.
   await settle(page);
-  await page.locator(`${P}txtQty`).fill(c.input.quantity);
-  await page.locator(`${P}txtRemark`).fill(c.input.remarks ?? '');
+  await enter(page.locator(`${P}txtQty`), c.input.quantity);
+  await enter(page.locator(`${P}txtRemark`), c.input.remarks ?? '');
   await settle(page);
   await expect(page.locator(`${P}txtQty`)).toHaveValue(c.input.quantity);
   await done('Entered item, quantity and remarks');
@@ -49,7 +50,7 @@ async function post({ page, c, target, done, defect }: Ctx) {
 
 async function approve({ page, c, target, done }: Ctx) {
   await page.getByRole('link', { name: 'PO Indent Status' }).click();
-  await page.locator(`${P}txtPOIndentNo`).fill(target);
+  await enter(page.locator(`${P}txtPOIndentNo`), target);
   await page.locator(`${P}btnSearchByPOIndentNo`).click();
   await page.waitForLoadState('networkidle');
   const notFound = await page.getByText('PO Indent not found...').isVisible();
@@ -67,7 +68,7 @@ async function approve({ page, c, target, done }: Ctx) {
   await expect(row).toHaveCount(1);
   await row.locator('[id$="_chkApprove"]').check();
   await expect(row.locator('[id$="_txtQtyApproved"]'), 'Approval offers the requested quantity').toHaveValue(new RegExp(`^\\s*${c.input.quantity}(\\.0+)?\\s*$`));
-  await row.locator('[id$="_txtQtyApproved"]').fill(c.input.quantity);
+  await enter(row.locator('[id$="_txtQtyApproved"]'), c.input.quantity);
   await done(`Loaded ${target} for approval`);
   await page.locator(`${P}btnApprove`).click();
   await page.waitForLoadState('networkidle');

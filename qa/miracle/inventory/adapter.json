@@ -34,7 +34,22 @@
     "adjustMrpBelowRate": "Rule check: adjustMrpBelowRate",
     "returnNoSupplier": "Rule check: returnNoSupplier",
     "workOrderBlank": "Rule check: workOrderBlank",
-    "indentSameStore": "Rule check: indentSameStore"
+    "indentSameStore": "Rule check: indentSameStore",
+    "screenLoads": "Screen check: screenLoads",
+    "emptySaveRefused": "Screen check: emptySaveRefused",
+    "zeroQuantity": "Screen check: zeroQuantity",
+    "negativeQuantity": "Screen check: negativeQuantity",
+    "textQuantity": "Screen check: textQuantity",
+    "quantityWithoutItem": "Screen check: quantityWithoutItem",
+    "markupRemarks": "Screen check: markupRemarks",
+    "loginValid": "Sign-in check: loginValid",
+    "loginEmpty": "Sign-in check: loginEmpty",
+    "loginNoPassword": "Sign-in check: loginNoPassword",
+    "loginUnknownUser": "Sign-in check: loginUnknownUser",
+    "loginQuoteInName": "Sign-in check: loginQuoteInName",
+    "loginLongName": "Sign-in check: loginLongName",
+    "loginPasswordHidden": "Sign-in check: loginPasswordHidden",
+    "loginNeeded": "Sign-in check: loginNeeded"
   },
   "outcomes": [
     "opened",
@@ -96,6 +111,30 @@
       "label": "Expiry date",
       "kind": "text",
       "card": "Purchase",
+      "required": false
+    },
+    "screen": {
+      "label": "Menu item",
+      "kind": "text",
+      "card": "Screen",
+      "required": false
+    },
+    "path": {
+      "label": "Screen path",
+      "kind": "text",
+      "card": "Screen",
+      "required": false
+    },
+    "button": {
+      "label": "Save button id",
+      "kind": "text",
+      "card": "Screen",
+      "required": false
+    },
+    "username": {
+      "label": "User name",
+      "kind": "text",
+      "card": "Sign in",
       "required": false
     }
   }
