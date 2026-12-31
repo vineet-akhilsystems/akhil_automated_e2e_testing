@@ -1,0 +1,102 @@
+{
+  "id": "miracle-inventory",
+  "product": "miracle",
+  "name": "Inventory - Playwright",
+  "spec": "tests/miracle/inventory/cases.spec.ts",
+  "prefix": "INV",
+  "actions": {
+    "menu": "Open the screen from the menu",
+    "save": "Fill fields and Save",
+    "post": "Post the requisition",
+    "approve": "Approve the requisition",
+    "generatePO": "Generate PO and Save",
+    "verifyPO": "Verify the PO",
+    "authorizePO": "Authorize the PO",
+    "saveGRN": "Save the GRN",
+    "postGRN": "Post the GRN",
+    "saveNewScreen": "Save on the Version 26 screen",
+    "addItemBlank": "Rule check: addItemBlank",
+    "saveEmptyList": "Rule check: saveEmptyList",
+    "saveItemNotAdded": "Rule check: saveItemNotAdded",
+    "unknownNumber": "Rule check: unknownNumber",
+    "postedIsReadOnly": "Rule check: postedIsReadOnly",
+    "duplicateItem": "Rule check: duplicateItem",
+    "approvedIsLocked": "Rule check: approvedIsLocked",
+    "approveNothing": "Rule check: approveNothing",
+    "approveMoreThanRequested": "Rule check: approveMoreThanRequested",
+    "generatePoNoSupplier": "Rule check: generatePoNoSupplier",
+    "generatePoNothingTicked": "Rule check: generatePoNothingTicked",
+    "saveEmptyPo": "Rule check: saveEmptyPo",
+    "poLineBlank": "Rule check: poLineBlank",
+    "poMrpBelowRate": "Rule check: poMrpBelowRate",
+    "saveEmptyGrn": "Rule check: saveEmptyGrn",
+    "adjustMoreThanStock": "Rule check: adjustMoreThanStock",
+    "adjustMrpBelowRate": "Rule check: adjustMrpBelowRate",
+    "returnNoSupplier": "Rule check: returnNoSupplier",
+    "workOrderBlank": "Rule check: workOrderBlank",
+    "indentSameStore": "Rule check: indentSameStore"
+  },
+  "outcomes": [
+    "opened",
+    "created",
+    "posted",
+    "approved",
+    "verified",
+    "authorized",
+    "saved",
+    "rejected"
+  ],
+  "variants": [
+    "PO Indent"
+  ],
+  "fields": {
+    "item": {
+      "label": "Item",
+      "kind": "text",
+      "card": "PO Indent",
+      "required": true
+    },
+    "quantity": {
+      "label": "Quantity",
+      "kind": "number",
+      "card": "PO Indent",
+      "required": true
+    },
+    "remarks": {
+      "label": "Indent Remarks",
+      "kind": "text",
+      "card": "PO Indent",
+      "required": false
+    },
+    "rate": {
+      "label": "Rate",
+      "kind": "number",
+      "card": "Purchase",
+      "required": false
+    },
+    "supplier": {
+      "label": "Supplier",
+      "kind": "text",
+      "card": "Purchase",
+      "required": false
+    },
+    "mrp": {
+      "label": "MRP",
+      "kind": "number",
+      "card": "Purchase",
+      "required": false
+    },
+    "batch_prefix": {
+      "label": "Batch prefix",
+      "kind": "text",
+      "card": "Purchase",
+      "required": false
+    },
+    "expiry_date": {
+      "label": "Expiry date",
+      "kind": "text",
+      "card": "Purchase",
+      "required": false
+    }
+  }
+}

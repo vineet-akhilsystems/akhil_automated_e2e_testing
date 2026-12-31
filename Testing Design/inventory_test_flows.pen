@@ -1,0 +1,5859 @@
+{
+  "version": "2.22",
+  "children": [
+    {
+      "type": "frame",
+      "id": "inv0064",
+      "layout": "vertical",
+      "name": "1 \u00b7 Entry, store selection and screen load",
+      "x": 0,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0060",
+          "content": "1 \u00b7 Entry, store selection and screen load",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0061",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0062",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0003",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0001",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0002",
+                  "content": "Login",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0004",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0007",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0005",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0006",
+                  "content": "Open Inventory menu",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0008",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0011",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0009",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0010",
+                  "content": "Choose store",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0012",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0015",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0013",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0014",
+                  "content": "Dashboard",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0016",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0019",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0017",
+                  "content": "Step 5",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0018",
+                  "content": "Open each screen",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0063",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0027",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0023",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0020",
+                  "content": "INV-001",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0022",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0021",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0024",
+              "content": "Sign in and reach the inventory dashboard",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0025",
+              "content": "Steps: Sign in as Admin, open Inventory, choose Central Store, Proceed",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0026",
+              "content": "Expected (assumed): Dashboard opens with Central Store in the header",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0035",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0031",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0028",
+                  "content": "INV-002",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0030",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0029",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0032",
+              "content": "Every store can be selected",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0033",
+              "content": "Steps: Repeat with Faisal, Linen & Laundry, Medical Store",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0034",
+              "content": "Expected (assumed): Header shows the chosen store",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0043",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0039",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0036",
+                  "content": "INV-003",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0038",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0037",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0040",
+              "content": "Proceed without choosing a store",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0041",
+              "content": "Steps: On Change Store press Proceed with [ Select ]",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0042",
+              "content": "Expected (assumed): A message asks for a store; no screen opens",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0051",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0047",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0044",
+                  "content": "INV-004",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0046",
+                  "layout": "vertical",
+                  "fill": "#DBEAFE",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0045",
+                      "content": "Smoke",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#1E40AF"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0048",
+              "content": "Every inventory screen loads",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0049",
+              "content": "Steps: Open each menu item under Setup, Inventory, Reports",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0050",
+              "content": "Expected (assumed): No server error and no return to login",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0059",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0055",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0052",
+                  "content": "INV-005",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0054",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0053",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0056",
+              "content": "Screen address without menu parameters",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0057",
+              "content": "Steps: While signed in, open a screen by its plain address",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0058",
+              "content": "Expected (assumed): Screen opens or access is refused cleanly; session is kept. Observed once: went to login",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0140",
+      "layout": "vertical",
+      "name": "2 \u00b7 Master setup",
+      "x": 1600,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0136",
+          "content": "2 \u00b7 Master setup",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0137",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0138",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0067",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0065",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0066",
+                  "content": "Unit Master",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0068",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0071",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0069",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0070",
+                  "content": "Item Group",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0072",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0075",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0073",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0074",
+                  "content": "Generic Master",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0076",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0079",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0077",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0078",
+                  "content": "Supplier Master",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0080",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0083",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0081",
+                  "content": "Step 5",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0082",
+                  "content": "Item Master",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0084",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0087",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0085",
+                  "content": "Step 6",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0086",
+                  "content": "Item Supplier Tagging",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0139",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0095",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0091",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0088",
+                  "content": "INV-006",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0090",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0089",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0092",
+              "content": "Create a unit",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0093",
+              "content": "Steps: Add 'Agent Testing Unit', save, search for it",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0094",
+              "content": "Expected (assumed): Unit is listed once",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0103",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0099",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0096",
+                  "content": "INV-007",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0098",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0097",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0100",
+              "content": "Duplicate unit is rejected",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0101",
+              "content": "Steps: Save the same unit again",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0102",
+              "content": "Expected (assumed): Duplicate message; no second row",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0111",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0107",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0104",
+                  "content": "INV-008",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0106",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0105",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0108",
+              "content": "Create a supplier",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0109",
+              "content": "Steps: Fill required fields with an 'Agent Testing' name, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0110",
+              "content": "Expected (assumed): Supplier is saved and searchable",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0119",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0115",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0112",
+                  "content": "INV-009",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0114",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0113",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0116",
+              "content": "Create an item",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0117",
+              "content": "Steps: Item Master: name, group, unit, HSN, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0118",
+              "content": "Expected (assumed): Item is saved and offered on purchase screens",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0127",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0123",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0120",
+                  "content": "INV-010",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0122",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0121",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0124",
+              "content": "Required fields are enforced",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0125",
+              "content": "Steps: Press Save on an empty Item Master",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0126",
+              "content": "Expected (assumed): Each missing field is reported; nothing saved",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0135",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0131",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0128",
+                  "content": "INV-011",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0130",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0129",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0132",
+              "content": "Tag item to supplier",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0133",
+              "content": "Steps: Item Supplier Tagging: pick the supplier and item, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0134",
+              "content": "Expected (assumed): Tag is shown after reload",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0192",
+      "layout": "vertical",
+      "name": "3 \u00b7 Purchase requisition and approval",
+      "x": 3200,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0188",
+          "content": "3 \u00b7 Purchase requisition and approval",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0189",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0190",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0143",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0141",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0142",
+                  "content": "PO Requisition",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0144",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0147",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0145",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0146",
+                  "content": "PO Requisition Status",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0148",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0151",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0149",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0150",
+                  "content": "Approve / reject",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0152",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0155",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0153",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0154",
+                  "content": "PO From Requisition",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0191",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0163",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0159",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0156",
+                  "content": "INV-012",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0158",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0157",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0160",
+              "content": "Raise a requisition",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0161",
+              "content": "Steps: Add an item and quantity, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0162",
+              "content": "Expected (assumed): A requisition number is issued with pending status",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0171",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0167",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0164",
+                  "content": "INV-013",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0166",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0165",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0168",
+              "content": "Zero or negative quantity",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0169",
+              "content": "Steps: Enter 0, then -1, and save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0170",
+              "content": "Expected (assumed): Both are rejected",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0179",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0175",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0172",
+                  "content": "INV-014",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0174",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0173",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0176",
+              "content": "Approve a requisition",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0177",
+              "content": "Steps: Approve it in PO Requisition Status",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0178",
+              "content": "Expected (assumed): Status becomes approved",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0187",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0183",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0180",
+                  "content": "INV-015",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0182",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0181",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0184",
+              "content": "Rejected requisition cannot become an order",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0185",
+              "content": "Steps: Reject, then open PO From Requisition",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0186",
+              "content": "Expected (assumed): It is not offered",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0244",
+      "layout": "vertical",
+      "name": "4 \u00b7 Quotation",
+      "x": 4800,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0240",
+          "content": "4 \u00b7 Quotation",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0241",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0242",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0195",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0193",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0194",
+                  "content": "Request For Quotation",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0196",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0199",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0197",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0198",
+                  "content": "Rate Entry",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0200",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0203",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0201",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0202",
+                  "content": "Quotation Comparison",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0204",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0207",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0205",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0206",
+                  "content": "Select supplier",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0243",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0215",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0211",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0208",
+                  "content": "INV-016",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0210",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0209",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0212",
+              "content": "Create a request for quotation",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0213",
+              "content": "Steps: Choose item and two suppliers, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0214",
+              "content": "Expected (assumed): Request number is issued",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0223",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0219",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0216",
+                  "content": "INV-017",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0218",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0217",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0220",
+              "content": "Enter supplier rates",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0221",
+              "content": "Steps: Enter a rate for each supplier, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0222",
+              "content": "Expected (assumed): Rates are kept after reload",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0231",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0227",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0224",
+                  "content": "INV-018",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0226",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0225",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0228",
+              "content": "Compare rates",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0229",
+              "content": "Steps: Open Quotation Comparison",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0230",
+              "content": "Expected (assumed): Both rates shown against the right supplier",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0239",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0235",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0232",
+                  "content": "INV-019",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0234",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0233",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0236",
+              "content": "Negative rate",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0237",
+              "content": "Steps: Enter -5 as a rate",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0238",
+              "content": "Expected (assumed): Rejected",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0320",
+      "layout": "vertical",
+      "name": "5 \u00b7 Purchase order, goods receipt and supplier return",
+      "x": 6400,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0316",
+          "content": "5 \u00b7 Purchase order, goods receipt and supplier return",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0317",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0318",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0247",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0245",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0246",
+                  "content": "Purchase Order",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0248",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0251",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0249",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0250",
+                  "content": "PO approval",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0252",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0255",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0253",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0254",
+                  "content": "GRN",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0256",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0259",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0257",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0258",
+                  "content": "GRN Acknowledge",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0260",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0263",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0261",
+                  "content": "Step 5",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0262",
+                  "content": "GRN to Accounts",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0264",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0267",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0265",
+                  "content": "Step 6",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0266",
+                  "content": "Supplier Return",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0319",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0275",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0271",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0268",
+                  "content": "INV-020",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0270",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0269",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0272",
+              "content": "Create a purchase order",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0273",
+              "content": "Steps: Supplier, item, quantity 10, rate, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0274",
+              "content": "Expected (assumed): PO number issued; totals equal quantity x rate plus tax",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0283",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0279",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0276",
+                  "content": "INV-021",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0278",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0277",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0280",
+              "content": "Receive the full order",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0281",
+              "content": "Steps: GRN against the PO, batch, expiry, quantity 10",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0282",
+              "content": "Expected (assumed): Stock rises by 10; PO is closed",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0291",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0287",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0284",
+                  "content": "INV-022",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0286",
+                  "layout": "vertical",
+                  "fill": "#FEF3C7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0285",
+                      "content": "Edge",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#92400E"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0288",
+              "content": "Partial receipt",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0289",
+              "content": "Steps: Receive 4 of 10",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0290",
+              "content": "Expected (assumed): PO stays open with 6 pending",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0299",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0295",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0292",
+                  "content": "INV-023",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0294",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0293",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0296",
+              "content": "Over-receipt",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0297",
+              "content": "Steps: Receive 11 of 10",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0298",
+              "content": "Expected (assumed): Blocked or needs a recorded approval",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0307",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0303",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0300",
+                  "content": "INV-024",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0302",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0301",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0304",
+              "content": "Expired batch",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0305",
+              "content": "Steps: Enter a past expiry date on GRN",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0306",
+              "content": "Expected (assumed): Rejected",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0315",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0311",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0308",
+                  "content": "INV-025",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0310",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0309",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0312",
+              "content": "Return to supplier",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0313",
+              "content": "Steps: Return 2 from the received batch",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0314",
+              "content": "Expected (assumed): Stock falls by 2",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0384",
+      "layout": "vertical",
+      "name": "6 \u00b7 Department requisition, issue, receipt and consumption",
+      "x": 8000,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0380",
+          "content": "6 \u00b7 Department requisition, issue, receipt and consumption",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0381",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0382",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0323",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0321",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0322",
+                  "content": "Dept Requisition",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0324",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0327",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0325",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0326",
+                  "content": "Dept. Issue From Requisition",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0328",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0331",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0329",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0330",
+                  "content": "Receipt From Store",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0332",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0335",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0333",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0334",
+                  "content": "Department Consumption",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0336",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0339",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0337",
+                  "content": "Step 5",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0338",
+                  "content": "Department Return",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0383",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0347",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0343",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0340",
+                  "content": "INV-026",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0342",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0341",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0344",
+              "content": "Raise a department requisition",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0345",
+              "content": "Steps: Request 5 of the test item",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0346",
+              "content": "Expected (assumed): Requisition number issued",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0355",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0351",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0348",
+                  "content": "INV-027",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0350",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0349",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0352",
+              "content": "Issue against requisition",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0353",
+              "content": "Steps: Issue 5",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0354",
+              "content": "Expected (assumed): Central Store stock falls by 5",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0363",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0359",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0356",
+                  "content": "INV-028",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0358",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0357",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0360",
+              "content": "Issue more than stock",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0361",
+              "content": "Steps: Issue a quantity above available",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0362",
+              "content": "Expected (assumed): Blocked; stock never goes negative",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0371",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0367",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0364",
+                  "content": "INV-029",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0366",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0365",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0368",
+              "content": "Receive in department",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0369",
+              "content": "Steps: Receipt From Store for that issue",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0370",
+              "content": "Expected (assumed): Department stock rises by 5",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0379",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0375",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0372",
+                  "content": "INV-030",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0374",
+                  "layout": "vertical",
+                  "fill": "#FEF3C7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0373",
+                      "content": "Edge",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#92400E"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0376",
+              "content": "Consume and return",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0377",
+              "content": "Steps: Consume 3, return 2",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0378",
+              "content": "Expected (assumed): Department stock 0; store stock rises by 2",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0448",
+      "layout": "vertical",
+      "name": "7 \u00b7 Patient issue, returns and settlement",
+      "x": 9600,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0444",
+          "content": "7 \u00b7 Patient issue, returns and settlement",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0445",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0446",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0387",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0385",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0386",
+                  "content": "OP Sale / IPD Issue / Emergency",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0388",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0391",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0389",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0390",
+                  "content": "Bill",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0392",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0395",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0393",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0394",
+                  "content": "Bill Settlement",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0396",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0399",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0397",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0398",
+                  "content": "Return",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0400",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0403",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0401",
+                  "content": "Step 5",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0402",
+                  "content": "Return approval",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0447",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0411",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0407",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0404",
+                  "content": "INV-031",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0406",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0405",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0408",
+              "content": "OP sale",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0409",
+              "content": "Steps: Pick a test patient, add item quantity 2, save",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0410",
+              "content": "Expected (assumed): Bill generated; stock falls by 2",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0419",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0415",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0412",
+                  "content": "INV-032",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0414",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0413",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0416",
+              "content": "IPD issue",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0417",
+              "content": "Steps: Issue to an admitted test patient",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0418",
+              "content": "Expected (assumed): Charge appears on that admission only",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0427",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0423",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0420",
+                  "content": "INV-033",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0422",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0421",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0424",
+              "content": "OP return",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0425",
+              "content": "Steps: Return 1 against the sale",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0426",
+              "content": "Expected (assumed): Stock rises by 1; amount reversed once",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0435",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0431",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0428",
+                  "content": "INV-034",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0430",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0429",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0432",
+              "content": "Return more than sold",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0433",
+              "content": "Steps: Return 3 of a sale of 2",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0434",
+              "content": "Expected (assumed): Blocked",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0443",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0439",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0436",
+                  "content": "INV-035",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0438",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0437",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0440",
+              "content": "Expired item cannot be sold",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0441",
+              "content": "Steps: Choose an expired batch",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0442",
+              "content": "Expected (assumed): Not offered or blocked",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "inv0516",
+      "layout": "vertical",
+      "name": "8 \u00b7 Stock control and reports",
+      "x": 11200,
+      "y": 0,
+      "width": 1500,
+      "padding": 32,
+      "gap": 16,
+      "cornerRadius": 24,
+      "fill": "#F1F5F9",
+      "children": [
+        {
+          "type": "text",
+          "id": "inv0512",
+          "content": "8 \u00b7 Stock control and reports",
+          "fontFamily": "Inter",
+          "fontSize": 30,
+          "fontWeight": "700",
+          "fill": "#1F2937",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "text",
+          "id": "inv0513",
+          "content": "Draft, not yet run. Flow order and expected results come from menu names and standard practice; confirm with a business analyst.",
+          "fontFamily": "Inter",
+          "fontSize": 13,
+          "fontWeight": "normal",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": 1436
+        },
+        {
+          "type": "frame",
+          "id": "inv0514",
+          "layout": "horizontal",
+          "gap": 10,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0451",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0449",
+                  "content": "Step 1",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0450",
+                  "content": "Opening Bal./Adj.",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0452",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0455",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0453",
+                  "content": "Step 2",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0454",
+                  "content": "Item Reorder Level",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0456",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0459",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0457",
+                  "content": "Step 3",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0458",
+                  "content": "Reorder Stock",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0460",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0463",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0461",
+                  "content": "Step 4",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0462",
+                  "content": "Stock Ledger",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0464",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0467",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0465",
+                  "content": "Step 5",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0466",
+                  "content": "Transaction Register",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0468",
+              "content": "\u2192",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal",
+              "fill": "#6B7280"
+            },
+            {
+              "type": "frame",
+              "id": "inv0471",
+              "layout": "vertical",
+              "width": 174,
+              "padding": 12,
+              "gap": 6,
+              "cornerRadius": 10,
+              "fill": "#FFFFFF",
+              "stroke": {
+                "align": "inside",
+                "thickness": 1,
+                "fill": "#CBD5E1"
+              },
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0469",
+                  "content": "Step 6",
+                  "fontFamily": "Inter",
+                  "fontSize": 11,
+                  "fontWeight": "normal",
+                  "fill": "#6B7280"
+                },
+                {
+                  "type": "text",
+                  "id": "inv0470",
+                  "content": "GST Register",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "fill": "#1F2937",
+                  "textGrowth": "fixed-width",
+                  "width": 150
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "inv0515",
+          "content": "Test cases",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "700",
+          "fill": "#1F2937"
+        },
+        {
+          "type": "frame",
+          "id": "inv0479",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0475",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0472",
+                  "content": "INV-036",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0474",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0473",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0476",
+              "content": "Opening balance",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0477",
+              "content": "Steps: Add 100 for the test item",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0478",
+              "content": "Expected (assumed): Stock Ledger shows +100",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0487",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0483",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0480",
+                  "content": "INV-037",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0482",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0481",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0484",
+              "content": "Ledger reconciles",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0485",
+              "content": "Steps: After flows 5 to 7, open Stock Ledger",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0486",
+              "content": "Expected (assumed): Opening + in - out equals closing",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0495",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0491",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0488",
+                  "content": "INV-038",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0490",
+                  "layout": "vertical",
+                  "fill": "#FEF3C7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0489",
+                      "content": "Edge",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#92400E"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0492",
+              "content": "Reorder level",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0493",
+              "content": "Steps: Set level above current stock",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0494",
+              "content": "Expected (assumed): Item appears in Reorder Stock",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0503",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0499",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0496",
+                  "content": "INV-039",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0498",
+                  "layout": "vertical",
+                  "fill": "#DCFCE7",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0497",
+                      "content": "Positive",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#166534"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0500",
+              "content": "Register matches documents",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0501",
+              "content": "Steps: Open Transaction Register for today",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0502",
+              "content": "Expected (assumed): Every test GRN is listed with matching amount",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "inv0511",
+          "layout": "vertical",
+          "width": 1436,
+          "padding": 20,
+          "gap": 8,
+          "cornerRadius": 12,
+          "fill": "#FFFFFF",
+          "stroke": {
+            "align": "inside",
+            "thickness": 1,
+            "fill": "#E2E8F0"
+          },
+          "children": [
+            {
+              "type": "frame",
+              "id": "inv0507",
+              "layout": "horizontal",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "inv0504",
+                  "content": "INV-040",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "fill": "#1F2937"
+                },
+                {
+                  "type": "frame",
+                  "id": "inv0506",
+                  "layout": "vertical",
+                  "fill": "#FEE2E2",
+                  "padding": [
+                    3,
+                    8
+                  ],
+                  "cornerRadius": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "inv0505",
+                      "content": "Negative",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600",
+                      "fill": "#991B1B"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "inv0508",
+              "content": "Invalid date range",
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "600",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0509",
+              "content": "Steps: From date after To date",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#4B5563",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            },
+            {
+              "type": "text",
+              "id": "inv0510",
+              "content": "Expected (assumed): Validation message; no report",
+              "fontFamily": "Inter",
+              "fontSize": 13,
+              "fontWeight": "normal",
+              "fill": "#1F2937",
+              "textGrowth": "fixed-width",
+              "width": 1396
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -30,4 +30,7 @@ tmp/
 qa/*/*/results/.*
 ~$*
 portal.sqlite*
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
 qa/tools/ai-runner/out/

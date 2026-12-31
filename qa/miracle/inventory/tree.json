@@ -1,0 +1,425 @@
+{
+  "module": "miracle-inventory",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "inventory",
+      "name": "Sign in and choose store",
+      "kind": "root"
+    },
+    {
+      "id": "g3",
+      "name": "Main screen",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "g4",
+      "name": "Purchase",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "g5",
+      "name": "Issue and receipt",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "g6",
+      "name": "Patient issue and return",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "g7",
+      "name": "Requisition and approval",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "g8",
+      "name": "Utility",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "g9",
+      "name": "Consignment",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "gother",
+      "name": "Dashboards, stores and other",
+      "parent": "inventory",
+      "kind": "group"
+    },
+    {
+      "id": "s3-main-screen-navigation",
+      "name": "3 main screen navigation",
+      "parent": "g3",
+      "kind": "step"
+    },
+    {
+      "id": "s4-1-returnable-item-part",
+      "name": "4.1 returnable item part",
+      "parent": "g4",
+      "kind": "step"
+    },
+    {
+      "id": "s4-2-purchase-order",
+      "name": "4.2 purchase order",
+      "parent": "g4",
+      "kind": "step",
+      "match": {
+        "action": [
+          "generatePO",
+          "verifyPO",
+          "authorizePO",
+          "saveEmptyPo",
+          "poLineBlank",
+          "poMrpBelowRate"
+        ]
+      }
+    },
+    {
+      "id": "s4-3-grn",
+      "name": "4.3 grn",
+      "parent": "g4",
+      "kind": "step",
+      "match": {
+        "action": [
+          "saveGRN",
+          "postGRN",
+          "saveEmptyGrn"
+        ]
+      }
+    },
+    {
+      "id": "s4-4-po-from-requisition",
+      "name": "4.4 po from requisition",
+      "parent": "g4",
+      "kind": "step",
+      "match": {
+        "action": [
+          "generatePoNoSupplier",
+          "generatePoNothingTicked"
+        ]
+      }
+    },
+    {
+      "id": "s4-5-supplier-return",
+      "name": "4.5 supplier return",
+      "parent": "g4",
+      "kind": "step",
+      "match": {
+        "action": [
+          "returnNoSupplier"
+        ]
+      }
+    },
+    {
+      "id": "s4-6-quotation-comparison",
+      "name": "4.6 quotation comparison",
+      "parent": "g4",
+      "kind": "step"
+    },
+    {
+      "id": "s4-6-quotation-entry",
+      "name": "4.6 quotation entry",
+      "parent": "g4",
+      "kind": "step"
+    },
+    {
+      "id": "s4-6-quotation-final-rate-entry",
+      "name": "4.6 quotation final rate entry",
+      "parent": "g4",
+      "kind": "step"
+    },
+    {
+      "id": "s4-6-request-for-quotation",
+      "name": "4.6 request for quotation",
+      "parent": "g4",
+      "kind": "step"
+    },
+    {
+      "id": "s4-7-work-order",
+      "name": "4.7 work order",
+      "parent": "g4",
+      "kind": "step",
+      "match": {
+        "action": [
+          "workOrderBlank"
+        ]
+      }
+    },
+    {
+      "id": "s4-8-opening-balance-adjustment",
+      "name": "4.8 opening balance adjustment",
+      "parent": "g4",
+      "kind": "step",
+      "match": {
+        "action": [
+          "adjustMoreThanStock",
+          "adjustMrpBelowRate"
+        ]
+      }
+    },
+    {
+      "id": "s5-1-department-issue",
+      "name": "5.1 department issue",
+      "parent": "g5",
+      "kind": "step"
+    },
+    {
+      "id": "s5-2-department-issue-from-requisition",
+      "name": "5.2 department issue from requisition",
+      "parent": "g5",
+      "kind": "step"
+    },
+    {
+      "id": "s5-3-department-return",
+      "name": "5.3 department return",
+      "parent": "g5",
+      "kind": "step"
+    },
+    {
+      "id": "s5-4-receipt-from-store",
+      "name": "5.4 receipt from store",
+      "parent": "g5",
+      "kind": "step"
+    },
+    {
+      "id": "s5-5-department-consumption",
+      "name": "5.5 department consumption",
+      "parent": "g5",
+      "kind": "step"
+    },
+    {
+      "id": "s6-1-ipd-issue",
+      "name": "6.1 ipd issue",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-2-ipd-return",
+      "name": "6.2 ipd return",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-3-op-sale",
+      "name": "6.3 op sale",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-4-op-return",
+      "name": "6.4 op return",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-5-op-return-direct",
+      "name": "6.5 op return direct",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-6-bill-settlement",
+      "name": "6.6 bill settlement",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-7-op-return-approval",
+      "name": "6.7 op return approval",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s6-8-op-return-approval-acknowledge",
+      "name": "6.8 op return approval acknowledge",
+      "parent": "g6",
+      "kind": "step"
+    },
+    {
+      "id": "s7-1-po-requisition-rol",
+      "name": "7.1 po requisition rol",
+      "parent": "g7",
+      "kind": "step"
+    },
+    {
+      "id": "s7-2-po-requisition",
+      "name": "7.2 po requisition",
+      "parent": "g7",
+      "kind": "step",
+      "match": {
+        "action": [
+          "save",
+          "post",
+          "saveNewScreen",
+          "menu",
+          "addItemBlank",
+          "saveEmptyList",
+          "saveItemNotAdded",
+          "unknownNumber",
+          "postedIsReadOnly",
+          "duplicateItem"
+        ]
+      }
+    },
+    {
+      "id": "s7-3-po-requisition-status",
+      "name": "7.3 po requisition status",
+      "parent": "g7",
+      "kind": "step",
+      "match": {
+        "action": [
+          "approve",
+          "approvedIsLocked",
+          "approveNothing",
+          "approveMoreThanRequested"
+        ]
+      }
+    },
+    {
+      "id": "s7-4-department-requisition-rol",
+      "name": "7.4 department requisition rol",
+      "parent": "g7",
+      "kind": "step"
+    },
+    {
+      "id": "s7-5-department-requisition",
+      "name": "7.5 department requisition",
+      "parent": "g7",
+      "kind": "step",
+      "match": {
+        "action": [
+          "indentSameStore"
+        ]
+      }
+    },
+    {
+      "id": "s7-6-department-requisition-status",
+      "name": "7.6 department requisition status",
+      "parent": "g7",
+      "kind": "step"
+    },
+    {
+      "id": "s8-1-substitute-items",
+      "name": "8.1 substitute items",
+      "parent": "g8",
+      "kind": "step"
+    },
+    {
+      "id": "s8-2-item-wise-stock",
+      "name": "8.2 item wise stock",
+      "parent": "g8",
+      "kind": "step"
+    },
+    {
+      "id": "s8-3-modify-batch-details",
+      "name": "8.3 modify batch details",
+      "parent": "g8",
+      "kind": "step"
+    },
+    {
+      "id": "s8-4-item-reorder-level",
+      "name": "8.4 item reorder level",
+      "parent": "g8",
+      "kind": "step"
+    },
+    {
+      "id": "s9-1-consignment-indent-acknowledge",
+      "name": "9.1 consignment indent acknowledge",
+      "parent": "g9",
+      "kind": "step"
+    },
+    {
+      "id": "s9-2-consignment-receiving",
+      "name": "9.2 consignment receiving",
+      "parent": "g9",
+      "kind": "step"
+    },
+    {
+      "id": "s9-3-raise-po-grn",
+      "name": "9.3 raise po grn",
+      "parent": "g9",
+      "kind": "step"
+    },
+    {
+      "id": "s9-4-consignment-return",
+      "name": "9.4 consignment return",
+      "parent": "g9",
+      "kind": "step"
+    },
+    {
+      "id": "s10-intimation",
+      "name": "10 intimation",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s11-dashboard",
+      "name": "11 dashboard",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s12-change-store",
+      "name": "12 change store",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s13-grn-to-accounts",
+      "name": "13 grn to accounts",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s14-grn-acknowledge",
+      "name": "14 grn acknowledge",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s15-store-wise-supplier",
+      "name": "15 store wise supplier",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s16-change-facility",
+      "name": "16 change facility",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s17-pharmacy-dispense",
+      "name": "17 pharmacy dispense",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s18-pharmacy-dispense-qms",
+      "name": "18 pharmacy dispense qms",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s19-discharge-dashboard",
+      "name": "19 discharge dashboard",
+      "parent": "gother",
+      "kind": "step"
+    },
+    {
+      "id": "s99-other-screens",
+      "name": "99 other screens",
+      "parent": "gother",
+      "kind": "step"
+    }
+  ]
+}

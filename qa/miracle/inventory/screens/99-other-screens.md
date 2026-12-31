@@ -1,0 +1,318 @@
+# 99. Other inventory screens in Pharmacy/ (not the main page of a manual section)
+
+Descriptions come from each page's header/title text, or the file name; behaviour not reviewed. "+V26" = a V26 copy exists. Reachability from the menu is unknown.
+
+Excluded as manual-section pages (the file-to-section match for 4.x-8.x is by name/title and not verified): AcknowledgeIndent, AddConsignment, ChangeFacility, ChangeStore, DEPIndent, DEPIndentApprovalList, DepartmenConsumption, DepartmentIssueSaleReturn, DrugInteractionReport, FacilityWiseReOrderStock, GRNAckByDept, GRNforAccounts, IPDItemReturn, ItemIssueSaleReturn, ItemReorderLevel, ItemWiseStock, OPReturnApproval, OpenTransactions, OpeningAndAdjustment, POFromIndent, POIndent, PurchaseOrder, RaiseIndent, RaiseIndentDept, RaisePOGRN, ReceiptFromStore, ReturnConsignment, ReturnToSupplier, ReturnableItem, StoreWiseSupplier, UpdateBatchDetails, WorkOrder, grn.
+Some listed pages (Quotation entry variants, sale returns, bill settlement, substitute items, indent status lists) may be the real page behind a manual section 4.6, 6.x, 7.x or 8.1; confirm on the live menu.
+
+- `AddDiscountSetup.aspx`: Setup/configuration: "Discount Setup"
+- `AddFinancialyear.aspx`: Screen: "Add New Financial Year"
+- `AddMRPMarginSetup.aspx`: Setup/configuration: "MRP Margin Setup"
+- `BarcodeValidation.aspx`: Screen: "Barcode Validation"
+- `BedCategoryWisePercentageSettings.aspx`: Screen: "BedCategory Wise Percentage Settings"
+- `BounceItemApprove.aspx`: Screen: "Bounce Item"
+- `BrandMaster.aspx`: Master maintenance: "Brand Master"
+- `BudgetHeadMaster.aspx`: Master maintenance: "Budget Head Master"
+- `BudgetMaster.aspx`: Master maintenance: "Budget Master"
+- `ChargeSetup.aspx`: Setup/configuration: "Charge Setup"
+- `CimsCategory.aspx`: Screen: "CIMS Details"
+- `ClosureSetup.aspx`: Setup/configuration: "Closure Setup"
+- `CommonSetupMaster.aspx`: Master maintenance: "Common Setup Master"
+- `CompanyItemSalesSetup.aspx`: Setup/configuration: Company Item Sales Setup (no header; guessed from file name)
+- `CompanyTypewiseHighValueSetup.aspx`: Setup/configuration: Company Typewise High Value Setup (no header; guessed from file name)
+- `CompanyWiseItemQtyIssue.aspx`: Screen: Company Wise Item Qty Issue (no header; guessed from file name)
+- `CompanyWiseLowCostItemTagging.aspx`: Mapping/tagging setup: Company Wise Low Cost Item Tagging (no header; guessed from file name)
+- `CompanyWiseSubCatQtyIssue.aspx`: Screen: Company Wise Sub Cat Qty Issue (no header; guessed from file name)
+- `Components/AddItem.aspx`: Shared popup: "Add Item"
+- `Components/AddItemV1.aspx`: Shared popup: "Add Item"
+- `Components/AddItemWithQty.aspx`: Shared popup: "Add Item"
+- `Components/AddItemWithQtyV1.aspx`: Shared popup: "Add Item"
+- `Components/CancelRemarks.aspx`: Shared popup: "Cancel Remarks"
+- `Components/ItemBatchGenericwise.aspx`: Shared popup: Item Batch Genericwise (no header; guessed from file name)
+- `Components/PasswordChecker.aspx`: Shared popup: "Password Authentication"
+- `Components/PasswordCheckerAllUser.aspx`: Shared popup: "Password Authentication"
+- `Components/PasswordCheckerAllUserV1.aspx`: Shared popup: "Password Authentication"
+- `Consignment/FindConsignment.aspx`: Search popup: "Search Consignment"
+- `Consignment/FindConsignmentIndent.aspx`: Search popup: "Search Indent"
+- `Consignment/FindReturnConsignment.aspx`: Search popup: "Search Return Consignment"
+- `ConsumeBreakageAndLoss.aspx` (+V26): Consume/breakage/loss entry (header text says "Receipt From Store")
+- `ConsumeBreakageAndLossDetail.aspx`: Screen: "Receipt Details"
+- `CreateStoreDirectly.aspx`: Screen: "Add New Store"
+- `DPCOMaxMrpTagging.aspx`: Mapping/tagging setup: "DPCO Max MRP Tagging"
+- `DPCOMaxUnitCostTagging.aspx`: Mapping/tagging setup: "DPCO Max Unit Cost Tagging"
+- `DepartmentWiseMinStock.aspx`: Screen: "Department Wise Min Stock"
+- `ExpiryDateRangeSetup.aspx`: Setup/configuration: "ExpiryDateRangeSetup(in Days)"
+- `External/MedicineLimitApproval.aspx` (+V26): Approval: "Medicine Limit Approval"
+- `Eye/Default.aspx`: Eye prescription / healthcare API page, not core inventory ("Augustam Healthcare API Consumer")
+- `Eye/EyePrescription.aspx`: Eye prescription / healthcare API page, not core inventory
+- `Eye/EyePrescriptionList.aspx`: Eye prescription / healthcare API page, not core inventory
+- `Eye/EyePrescriptionOrdeItems.aspx`: Eye prescription / healthcare API page, not core inventory
+- `Eye/EyePrescriptionOrderList.aspx`: Eye prescription / healthcare API page, not core inventory
+- `Eye/Index.aspx`: Eye prescription / healthcare API page, not core inventory ("Healthcare API - Main Menu")
+- `Eye/ViewPdf.aspx`: Eye prescription / healthcare API page, not core inventory
+- `FindGeneric.aspx`: Search popup: "Search Generic"
+- `FindItemBrandMaster.aspx`: Search popup: "Search Item"
+- `FindItemBrandMasterRequest.aspx`: Search popup: "Search Item Request"
+- `FindItemMaster.aspx`: Search popup: "Search Item"
+- `FindManufactureMaster.aspx`: Search popup: "Search Manufacture"
+- `FindSupplierMaster.aspx`: Search popup: "Search Supplier"
+- `FixMrpMaster.aspx`: Master maintenance: Fix Mrp Master (no header; guessed from file name)
+- `FormulationMaster.aspx`: Master maintenance: "Formulation Master"
+- `FreeScheemeSearch.aspx`: Search list: "Free Scheeme Search"
+- `GRN/BatchSwap.aspx`: Screen: "Batch Swap"
+- `GRN/FindGRN.aspx`: Search popup: "Search GRN"
+- `GRN/FindGRNPO.aspx`: Search popup: "Search PO"
+- `GRN/FindGRN_Interface.aspx`: Search popup: "Search GRN"
+- `GRN/GRNCreditNote.aspx`: Screen: "Credit Note"
+- `GRN/GRNItemCharges.aspx`: Screen: "GRN Item Charge Detail(s)"
+- `GRN/GRNOtherCharges.aspx`: Screen: "Other Charges"
+- `GRN/GRN_Interface.aspx`: Screen: "GRN Interface"
+- `GRN/GrnDebitCreditApproval.aspx`: Approval: Grn Debit Credit Approval (no header; guessed from file name)
+- `GRN/ItemBatchAudit.aspx`: Screen: "Item Batch Audit"
+- `GRN/ItemBatchDetails.aspx`: Screen: "Item Batch Details"
+- `GRN/ItemLastPurchaseRates.aspx`: Screen: "Item's Last Purchase Rates"
+- `GRN/ReturnableItemList.aspx`: List: "Search PO"
+- `GRN/SupplierEvaluationForm.aspx`: Screen: "Supplier Evaluation Form"
+- `GRN/grnV1.aspx`: Screen: "GRN (Goods Receipt Notes)"; variant of grn
+- `GRNPrint.aspx`: Screen: GRN Print (no header; guessed from file name)
+- `GRNforAccountsSearch.aspx`: Search list: "Sent To Accounts Search"
+- `GSTChargeExclude.aspx`: Screen: GST Charge Exclude (no header; guessed from file name)
+- `GenericMaster.aspx`: Master maintenance: "Generic Master"
+- `IPTAT_Dashboard.aspx` (+V26): "Pharmacy Dashboard", appears to be IP turnaround-time monitoring (from file name)
+- `Indent/AutoDepartmentIndent.aspx`: Screen: "Auto Department Indent"
+- `Indent/BounceItemDetails.aspx`: Screen: Bounce Item Details (no header; guessed from file name)
+- `Indent/DEPIndentApproval.aspx`: Approval: "Department Indent Approval"
+- `Indent/DEPIndentApprovalListV1.aspx`: Approval: "Raise Dept. Issue"; variant of DEPIndentApprovalList
+- `Indent/DEPIndentIssue.aspx`: Screen: "Department Indent Issue"
+- `Indent/DEPIndentIssueV1.aspx`: Screen: "Department Indent Issue"
+- `Indent/DEPIndentPendingQty.aspx`: Screen: "Pending Quantity"
+- `Indent/DEPIndentSearch.aspx` (+V26): Search list: "Search Department Indent"
+- `Indent/DEPIndentSearchV1.aspx`: Search list: "Search Department Indent"
+- `Indent/DEPIndentSearch_AllStore.aspx`: Search list: "Search Department Indent"
+- `Indent/DepartmentIndentPendingPopup.aspx`: Popup: "Pending Department Indent"
+- `Indent/DeptIndentListDump.aspx`: List: "Search Department Indent Draft"
+- `Indent/IndentApproval.aspx` (+V26): Approval: "Indent Approval"
+- `Indent/IndentApprovalSetup.aspx`: Setup/configuration: "Indent Approval Setup"
+- `Indent/IndentApprovalV1.aspx`: Approval: "Indent Approval"
+- `Indent/IndentItemSearch.aspx`: Search list: "Item Search"
+- `Indent/ManualIndentRaise.aspx`: Screen: "Manual Indent"
+- `Indent/ManualIndentSearchApprove.aspx`: Search list: "Indent Approval"
+- `Indent/PODetails.aspx`: Screen: "Indent Item PO Details"
+- `Indent/POIndentList.aspx`: List: "Search PO Indent"
+- `Indent/POIndentListAll.aspx`: List: "Search PO Indent"
+- `Indent/POIndentListDump.aspx`: List: "Search PO Indent Draft"
+- `Indent/POIndentListV1.aspx`: List: "Search PO Indent"
+- `Indent/POIndentList_BLK.aspx`: List: "Search PO Indent"
+- `Indent/POIndentV1.aspx`: Screen: "PO Indent"; variant of POIndent
+- `Indent/RaiseIndentDeptPO.aspx` (+V26): Screen: "PI from Pending DI"
+- `Indent/RaiseIndentDeptV1.aspx`: Screen: "Department Indent - ROL"; variant of RaiseIndentDept
+- `Indent/RaiseIndentV1.aspx`: Screen: "Item Re-Order Quantity"; variant of RaiseIndent
+- `Indent/StoreWiseStock.aspx`: Screen: "Store Wise Stock"
+- `IssueSaleLimitAmount.aspx`: Screen: "Payer Medicine Limit"
+- `Item.aspx`: Screen: Item (no header; guessed from file name)
+- `ItemBrandMaster.aspx`: Master maintenance: "Item Master"
+- `ItemBrandMasterRequisition.aspx` (+V26): Master maintenance: "Item Master Request"
+- `ItemCategoryDetails.aspx`: Screen: Item Category Details (no header; guessed from file name)
+- `ItemCategoryMaster.aspx`: Master maintenance: Item Category Master (no header; guessed from file name)
+- `ItemCloseMaster.aspx`: Master maintenance: "Item Close Master"
+- `ItemFlagMaster.aspx`: Master maintenance: "Item Flag Master"
+- `ItemFlagTagging.aspx`: Mapping/tagging setup: "Item Flag Tagging"
+- `ItemMasterAdditionalfields.aspx`: Master maintenance: "Item Additional Fields"
+- `ItemMasterAdditionalfieldsNew.aspx`: Master maintenance: "Item Additional Fields"
+- `ItemMasterDetails.aspx`: Master maintenance: "Item Master Details"
+- `ItemNatureMaster.aspx`: Master maintenance: "Item Nature"
+- `ItemPacking.aspx`: Screen: "Item Packing"
+- `ItemProfileDetails.aspx`: Screen: "Item Profile Details"
+- `ItemReorderLevelBalaji.aspx`: Screen: "Item Reorder Level"; variant of ItemReorderLevel
+- `ItemReusableCost.aspx`: Screen: Item Reusable Cost (no header; guessed from file name)
+- `ItemSupplierTagging.aspx`: Mapping/tagging setup: "Item Supplier Tagging"
+- `ItemTemplateTag.aspx`: Mapping/tagging setup: Item Template Tag (no header; guessed from file name)
+- `ItemUnitMaster.aspx`: Master maintenance: "Item Unit Master"
+- `ItemUnitSearch.aspx`: Search list: "Item Unit Search"
+- `LabConsumption.aspx`: Screen: Lab Consumption (no header; guessed from file name)
+- `LowCostItemsTagging.aspx`: Mapping/tagging setup: Low Cost Items Tagging (no header; guessed from file name)
+- `MainGenericMaster.aspx`: Master maintenance: "Main Generic Master"
+- `MarketedByMaster.aspx`: Master maintenance: "MarketedByMaster"
+- `Master/ABCSetup.aspx`: Master maintenance: "ABC Setup"
+- `Master/AITSetup.aspx`: Master maintenance: "AIT Setup Master"
+- `Master/CbuDataTransfer.aspx`: Master maintenance: "CBU Data Transfer"
+- `Master/ClassSetup.aspx`: Master maintenance: "ABC Setup"
+- `Master/CompanyTypeWiseItemSubCat.aspx`: Master maintenance: "Exclude for Ward Indent(Discharge)"
+- `Master/DPCOMRPDataTransfer.aspx`: Master maintenance: "DPCO Max MRP Data Transfer"
+- `Master/DPCOUnitDataTransfer.aspx`: Master maintenance: "DPCO Max unit Data Transfer"
+- `Master/DailyLimitMaster.aspx`: Master maintenance: Daily Limit Master (no header; guessed from file name)
+- `Master/DiscountOnOPSale.aspx`: Master maintenance: "Apply Discount after OP sale"
+- `Master/EmailSelection.aspx`: Master maintenance: "Select Email"
+- `Master/FSNSetup.aspx`: Master maintenance: "FSN Setup"
+- `Master/FacilityWiseItemCloseMaster.aspx`: Master maintenance: "Facility Wise Item Close Master"
+- `Master/ItemBarcodePrint.aspx`: Master maintenance: Item Barcode Print (no header; guessed from file name)
+- `Master/ItemMasterCommonPopup.aspx`: Master maintenance: Item Master Common Popup (no header; guessed from file name)
+- `Master/ItemMrpSetUp.aspx`: Master maintenance: "Margin SetUp"
+- `Master/ItemMrpSetUpCompanyWise.aspx`: Master maintenance: "Margin SetUp CompanyWise"
+- `Master/ItemWiseService.aspx`: Master maintenance: Item Wise Service (no header; guessed from file name)
+- `Master/SoundAlikeSetup.aspx`: Master maintenance: Sound Alike Setup (no header; guessed from file name)
+- `MedicationFrequencyMaster.aspx`: Master maintenance: Medication Frequency Master (no header; guessed from file name)
+- `NarcoticsItemPurchaseLimit.aspx`: Screen: "Narcotics Purchase Limit"
+- `OpeningAndAdjustmentReport.aspx`: Report: "Opening And Adjustment Report"
+- `PHRHSNGroupMaster.aspx`: Master maintenance: "PHR HSN Group Master"
+- `PackingMaster.aspx`: Master maintenance: "Packing Master"
+- `PanelPriceRequired.aspx`: Screen: "Panel Price Required"
+- `PanelPriceRequiredForMoolchand.aspx`: Screen: "Panel Price"
+- `PanelPriceRequiredNewForMoolchand.aspx`: Screen: "Panel Price"
+- `PatientDetailspopup.aspx`: Screen: "Patient Details"
+- `PharmacyChecklist.aspx` (+V26): Screen: "Pharmacy CheckList"
+- `PhrHSNCodeMaster.aspx`: Master maintenance: "PHR HSN Code Master"
+- `PurchaseOrder/AddItemForDSRN.aspx`: Screen: "Work Order"
+- `PurchaseOrder/FindPurchaseOrder.aspx`: Search popup: "Search PO"
+- `PurchaseOrder/FindPurchaseOrderMultiple.aspx`: Search popup: "Search PO"
+- `PurchaseOrder/FindPurchaseOrder_Myanmar.aspx`: Search popup: "Search PO"
+- `PurchaseOrder/FindWorkOrder.aspx`: Search popup: "Search Work Order"
+- `PurchaseOrder/FindWorkOrderInvoice.aspx`: Search popup: "Search Invoice Order"
+- `PurchaseOrder/OtherCharges.aspx`: Screen: "Other Charges"
+- `PurchaseOrder/POAnnexures.aspx`: Screen: "PO Annexures"
+- `PurchaseOrder/POApprovalRouting.aspx`: Approval: PO Approval Routing (no header; guessed from file name)
+- `PurchaseOrder/POApprovalSetup.aspx`: Setup/configuration: PO Approval Setup (no header; guessed from file name)
+- `PurchaseOrder/POGatePassSearch.aspx`: Search list: "Gate Pass Details"
+- `PurchaseOrder/POGetPassEntry.aspx` (+V26): Screen: "Gate Pass Entry"
+- `PurchaseOrder/POItemDetails.aspx`: Screen: "PO Item Details"
+- `PurchaseOrder/SearchSRN.aspx`: Search list: "Search Invoice Order"
+- `PurchaseOrder/WO_OtherCharges.aspx`: Screen: "Other Charges"
+- `PurchaseOrder/WorkOrderInvoice.aspx` (+V26): Screen: "Work Order Invoice"
+- `PurchaseOrder/WorkOrderLOI.aspx`: Screen: "Work Order LOI"
+- `PurchaseOrder/WorkOrderV1.aspx`: Screen: "Work Order"; variant of WorkOrder
+- `PurchaseOrderNotes.aspx`: Screen: "Purchase Order Notes"
+- `Quotation/CSApprovalSetup.aspx`: Setup/configuration: "CS Approval Setup"
+- `Quotation/ItemLastPurchaseDetails.aspx`: Screen: "Last Purchse Rates"
+- `Quotation/POIndentListForRFQ.aspx`: List: "Search PO Indent"
+- `Quotation/QuotItemCharges.aspx`: Screen: "Quotation Item Charge Detail(s)"
+- `Quotation/QuotItemCharges_new.aspx`: Screen: "Quotation Item Charge Detail(s)"
+- `Quotation/Quotation.aspx` (+V26): Screen: "Quotation Final Rates Entry"
+- `Quotation/QuotationComparison.aspx`: Screen: "Quotation Comparison"
+- `Quotation/QuotationDetails.aspx`: Screen: "Quotation Supplier Details"
+- `Quotation/QuotationFinalRateEntry.aspx` (+V26): Screen: "Quotation Final Rate Entry"
+- `Quotation/QuotationItemCharge.aspx`: Screen: "GRN Item Charge Detail(s)"
+- `Quotation/QuotationSearchList.aspx`: Search list: "Search Quotation"
+- `Quotation/RFQSearchList.aspx`: Search list: "Search RFQ"
+- `Quotation/RequestForQuotation.aspx` (+V26): Screen: "Request For Quotation"
+- `Quotation/SearchCS.aspx`: Search list: "Search CS"
+- `RackStoreWise.aspx`: Screen: "Item Rack Store Wise"
+- `ReasonMaster.aspx`: Master maintenance: "Delay Master"
+- `ReceiptFromStoreDetails.aspx`: Screen: "Receipt Details"
+- `ReceiptFromStoreV1.aspx`: Screen: "Receipt From Store"; variant of ReceiptFromStore
+- `ReportCommonEI.aspx`: Report: "MIS Reports"
+- `ReportCommonSTB.aspx`: Report: "Stock Ledger"
+- `ReportCommonSearch.aspx`: Report: Report Common Search (no header; guessed from file name)
+- `ReportInPatientSearch.aspx`: Report: "Patient Issue/Return"
+- `ReportStock.aspx`: Report: "Stock As On Date"
+- `ReportSubGroupTagging.aspx`: Report: Report Sub Group Tagging (no header; guessed from file name)
+- `Reports/CashSaleReport.aspx`: Report: "CASH SALE"
+- `Reports/CompanyWiseConsumption.aspx`: Report: "Company Wise Consumption"
+- `Reports/DepartmentIssueNote.aspx`: Report: Department Issue Note (no header; guessed from file name)
+- `Reports/FSNItems.aspx`: Report: "FSN Items"
+- `Reports/GRNRegister.aspx`: Report: "Transaction Register"
+- `Reports/GSTRegister.aspx`: Report: GST Register (no header; guessed from file name)
+- `Reports/IPSaleDocReport.aspx`: Report: "IP Sale Issue Document"
+- `Reports/LabConsumptionReport.aspx`: Report: "OP/IP Summary Reports"
+- `Reports/MasterList.aspx`: Report: "Master List"
+- `Reports/OnDemandReport.aspx`: Report: "Report - OnDemandReport"
+- `Reports/OpSaleReport.aspx`: Report: "Sale Report"
+- `Reports/PharmacyCustomizeReport.aspx`: Report: Pharmacy Customize Report (no header; guessed from file name)
+- `Reports/PrintMasterReport.aspx`: Report: Print Master Report (no header; guessed from file name)
+- `Reports/PrintPickList.aspx`: Report: Print Pick List (no header; guessed from file name)
+- `Reports/PrintReport.aspx`: Report: Print Report (no header; guessed from file name)
+- `Reports/PrintReportBuilderCustom.aspx`: Report: "Custom MIS Reports"
+- `Reports/PrintReportBuilderReport.aspx`: Report: Print Report Builder Report (no header; guessed from file name)
+- `Reports/PurchaseMargin.aspx`: Report: "Purchase Margin"
+- `Reports/PurchaseOrderReport.aspx`: Report: Purchase Order Report (no header; guessed from file name)
+- `Reports/ReturnDocReport.aspx`: Report: "Return Document"
+- `Reports/StockReOrderQty.aspx`: Report: "Report Stock Re-Order Quantity"
+- `Reports/SurgeryProcedureWisePatientMedicationReport.aspx`: Report: "Master List"
+- `Reports/TopNItem.aspx`: Report: "Top n Item(s)"
+- `Reports/abcAnalysis.aspx`: Report: "ABC Analysis"
+- `ReusableItems.aspx`: Screen: Reusable Items (no header; guessed from file name)
+- `SaleIssue/AddItemSubstitute.aspx` (+V26): Screen: Add Item Substitute (no header; guessed from file name)
+- `SaleIssue/AddItemSubstituteV1.aspx`: Screen: Add Item Substitute V1 (no header; guessed from file name)
+- `SaleIssue/ApprovedWardIndent.aspx`: Screen: Approved Ward Indent (no header; guessed from file name)
+- `SaleIssue/BillSattlement.aspx`: Screen: Bill Sattlement (no header; guessed from file name)
+- `SaleIssue/CompanyBillSattlement.aspx`: Screen: "Advance Settlement"
+- `SaleIssue/CreditNote.aspx`: Screen: Credit Note (no header; guessed from file name)
+- `SaleIssue/DepartmenConsumptionV1.aspx`: Screen: "Department Consumption"; variant of DepartmenConsumption
+- `SaleIssue/DepartmentCondemnationDetails.aspx`: Screen: "Department Condemnation Details"
+- `SaleIssue/DepartmentConsumptionList.aspx`: List: "Search Department Cosumption"
+- `SaleIssue/DepartmentConsumptionListV1.aspx`: List: "Search Department Cosumption"
+- `SaleIssue/DepartmentIssueDetails.aspx`: Screen: "Department Issue Details"
+- `SaleIssue/DepartmentIssueDetailsV1.aspx`: Screen: "Department Issue Details"
+- `SaleIssue/DepositExhaustedAuthentication.aspx`: Screen: "Deposit Exhausted Authentication"
+- `SaleIssue/DepositStatus.aspx`: Screen: "Patient Deposit Status"
+- `SaleIssue/DeptCondemnation.aspx`: Screen: "Department Condemnation"
+- `SaleIssue/DischargeIntimation.aspx`: Discharge Intimation patient list with discharge summary view
+- `SaleIssue/EDItemReturn.aspx` (+V26): Screen: "Emergency Item Return"
+- `SaleIssue/EDItemReturnV1.aspx`: Screen: "Emergency Item Return"
+- `SaleIssue/HelpPopup.aspx`: Popup: "Help"
+- `SaleIssue/IPDItemIssue.aspx`: Screen: IPD Item Issue (no header; guessed from file name)
+- `SaleIssue/IPDItemReturnV1.aspx`: Screen: "IPD Item Return"; variant of IPDItemReturn
+- `SaleIssue/IpIssueDispatch.aspx`: Screen: "Ip Issue Dispatch"
+- `SaleIssue/IssueDiscount.aspx`: Screen: "Discount"
+- `SaleIssue/ItemBrandMaster.aspx`: Master maintenance: "Item Master"
+- `SaleIssue/ItemIssueSaleReturn_CreditSaleToCashPat.aspx`: Screen: Item Issue Sale Return Credit Sale To Cash Pat (no header; guessed from file name)
+- `SaleIssue/ItemReturn.aspx` (+V26): Screen: "OP Item Return Direct"
+- `SaleIssue/ItemReturnV2.aspx` (+V26): Screen: "OP Item Return Direct"
+- `SaleIssue/ItemReturnWithoutSale.aspx` (+V26): Screen: "Item Return Direct"
+- `SaleIssue/ItemReturn_Issue.aspx` (+V26): Screen: Item Return Issue (no header; guessed from file name)
+- `SaleIssue/ManualCoPayPharmacy.aspx`: Screen: Manual Co Pay Pharmacy (no header; guessed from file name)
+- `SaleIssue/MasterActivityList.aspx` (+V26): Master maintenance: "Activity List"
+- `SaleIssue/NewItems.aspx`: Screen: "New Items"
+- `SaleIssue/OPBillSettlement.aspx`: Screen: OP Bill Settlement (no header; guessed from file name)
+- `SaleIssue/OpIssueDispatch.aspx`: Screen: "Ip Issue Dispatch"
+- `SaleIssue/POBatchDeatils.aspx`: Screen: "Batch Details"
+- `SaleIssue/PatientDetails.aspx`: Screen: "Patient Details"
+- `SaleIssue/PatientDetailsNew.aspx`: Screen: "Patient Details"
+- `SaleIssue/PatientRequestFromWard.aspx`: Screen: "Request From Ward"
+- `SaleIssue/ReceivingStoreStockPopUp.aspx`: Screen: Receiving Store Stock Pop Up (no header; guessed from file name)
+- `SaleIssue/ViewDocument.aspx`: Screen: "Document Details"
+- `SaleIssue/ViewDocumentV1.aspx`: Screen: "Document Details"
+- `SaleIssue/WardIndentUnlock.aspx`: Screen: "Unlock Ward Indent"
+- `SaleSetup.aspx`: Setup/configuration: Sale Setup (no header; guessed from file name)
+- `SaleSetupMaster.aspx`: Master maintenance: "Sale Setup Master"
+- `SalesSetupV1.aspx`: Setup/configuration: Sales Setup V1 (no header; guessed from file name)
+- `ScheemeMaster.aspx`: Master maintenance: "Free Scheeme Master"
+- `SeriesSetup.aspx`: Setup/configuration: "Series Setup"
+- `ServiceItemTagging.aspx`: Mapping/tagging setup: "Service Item Tagging"
+- `SimilarItems.aspx`: Screen: "Similar Items List"
+- `SlabMaster.aspx`: Master maintenance: "Category Slab Master"
+- `SlabSearch.aspx`: Search list: "Category Slab Search"
+- `StockUpdate.aspx`: Screen: "Stock Take"
+- `StockVerification.aspx`: Screen: "Stock Take"
+- `StoreFacilityTaggingForIndAndIss.aspx`: Mapping/tagging setup: "Store Facility Tagging"
+- `StoreFixItemtagging.aspx`: Screen: "Store FixItem Tagging"
+- `StoreItemSubGroupTagging.aspx`: Mapping/tagging setup: "Store Sub Group Tagging"
+- `StoreItemTagging.aspx`: Mapping/tagging setup: "Store Item Tagging"
+- `StoreMaster.aspx`: Master maintenance: "Add New Store"
+- `StoreWiseFixStockItems.aspx`: Screen: "Store Wise Fix Stock Items"
+- `StrengthMaster.aspx`: Master maintenance: "Item Strength Master"
+- `SupplierManufactureTagging.aspx`: Mapping/tagging setup: "Supplier Manufacture Tagging"
+- `SupplierMaster.aspx`: Master maintenance: "Supplier Master"
+- `SupplierMasterDocs.aspx`: Master maintenance: "Supplier Master"
+- `SupplierTermsConditionTagging.aspx`: Mapping/tagging setup: "Supplier Terms & Condition Tagging"
+- `SupplierVendorGroupTagging.aspx`: Mapping/tagging setup: "Supplier Manufacture Tagging"
+- `TaxMaster.aspx`: Master maintenance: "Tax Field(s)"
+- `Transaction/CreditNotePo.aspx`: Screen: "Credit Note"
+- `Transaction/CreditNoteSearch.aspx`: Search list: "Search Documents Credit Note"
+- `Transaction/FindPOApprovalStatus.aspx`: Search popup: "PO Approval Status"
+- `Transaction/GatePassOutward.aspx` (+V26): Screen: "Gate Pass"
+- `Transaction/ItemConversion.aspx` (+V26): Screen: "Items to Convert"
+- `Transaction/ItemConversionSearch.aspx`: Search list: Item Conversion Search (no header; guessed from file name)
+- `Transaction/ItemtransactionMaster.aspx`: Master maintenance: Itemtransaction Master (no header; guessed from file name)
+- `Transaction/OPSaleFollowup.aspx`: Screen: "OP Sale Patient Follow up"
+- `Transaction/OpenTransactionsIntimation.aspx`: Popup of pending returns/ward requests before pharmacy clearance (used by section 10)
+- `Transaction/OpeningAndAdjustmentSearch.aspx`: Search list: Opening And Adjustment Search (no header; guessed from file name)
+- `Transaction/POApprovalStatus.aspx`: Approval: "PO Approval Status"
+- `Transaction/ReturnToSupplierSearch.aspx`: Search list: "Search Documents Return to Supplier"
+- `Transaction/SearchGatePass.aspx`: Search list: "Search Documents Return to Supplier"
+- `UnAcknowledgeGRN.aspx`: Screen: "UnAcknowledge GRN"
+- `UnitMaster.aspx`: Master maintenance: "Unit Master"
+- `ValuesGroup.aspx`: Screen: Values Group (no header; guessed from file name)
+- `ValuesMaster.aspx`: Master maintenance: "Values Master"
+- `ViewHistory.aspx`: Screen: "Item Issue History"
+- `WOItemMaster.aspx`: Master maintenance: "WO Item Master"
+- `addBounceItem.aspx`: Screen: "Bounce Item"
